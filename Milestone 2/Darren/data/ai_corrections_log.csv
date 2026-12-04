@@ -99,15 +99,15 @@ item_id,song_title,field,original_value,corrected_value,change_type,verified,ver
 36,Nasty,platform_genre,R&B/Soul,R&B/Soul (Apple Music),format: source platform added to label,,,
 36,Nasty,evidence_file,036.png,evidence/036.png,format: folder added to path,,,
 37,Beautiful Things,release_year,2024-01-18,2024,format: date shortened to year,,,
-37,Beautiful Things,chart_peak,1,unknown,value changed,pending_audit,,peak to be checked against archived TikTok Billboard Top 50 pages
+37,Beautiful Things,chart_peak,1,unknown,value changed,correction right: original value was wrong,audit/data/peak_comparison.csv,archived peak: 2; checked against 75 of 77 archived weekly TikTok Billboard Top 50 charts
 37,Beautiful Things,platform_genre,Pop,Pop (Apple Music),format: source platform added to label,,,
 37,Beautiful Things,evidence_file,037.png,evidence/037.png,format: folder added to path,,,
 38,BIRDS OF A FEATHER,release_year,2024-05-17,2024,format: date shortened to year,,,
-38,BIRDS OF A FEATHER,chart_peak,1,unknown,value changed,pending_audit,,peak to be checked against archived TikTok Billboard Top 50 pages
+38,BIRDS OF A FEATHER,chart_peak,1,unknown,value changed,correction right: original value was wrong,audit/data/peak_comparison.csv,archived peak: 3; checked against 75 of 77 archived weekly TikTok Billboard Top 50 charts
 38,BIRDS OF A FEATHER,platform_genre,Alternative,Alternative (Apple Music),format: source platform added to label,,,
 38,BIRDS OF A FEATHER,evidence_file,038.png,evidence/038.png,format: folder added to path,,,
 39,Hell N Back,release_year,2023-09-21,2023,format: date shortened to year,,,
-39,Hell N Back,chart_peak,1,unknown,value changed,pending_audit,,peak to be checked against archived TikTok Billboard Top 50 pages
+39,Hell N Back,chart_peak,1,unknown,value changed,correction right: original value was wrong,audit/data/peak_comparison.csv,archived peak: 2; checked against 75 of 77 archived weekly TikTok Billboard Top 50 charts
 39,Hell N Back,platform_genre,Alternative,Alternative (Apple Music),format: source platform added to label,,,
 39,Hell N Back,evidence_file,039.png,evidence/039.png,format: folder added to path,,,
 40,i like the way you kiss me,release_year,2024-03-19,2024,format: date shortened to year,,,
@@ -123,22 +123,22 @@ item_id,song_title,field,original_value,corrected_value,change_type,verified,ver
 44,La Diabla,platform_genre,Latin,Latin (Apple Music),format: source platform added to label,,,
 44,La Diabla,evidence_file,044.png,evidence/044.png,format: folder added to path,,,
 45,Espresso,release_year,2024-04-11,2024,format: date shortened to year,,,
-45,Espresso,chart_peak,1,unknown,value changed,pending_audit,,peak to be checked against archived TikTok Billboard Top 50 pages
+45,Espresso,chart_peak,1,unknown,value changed,correction right: original value was wrong,audit/data/peak_comparison.csv,archived peak: 17; checked against 75 of 77 archived weekly TikTok Billboard Top 50 charts
 45,Espresso,platform_genre,Pop,Pop (Apple Music),format: source platform added to label,,,
 45,Espresso,evidence_file,045.png,evidence/045.png,format: folder added to path,,,
 46,Please Please Please,release_year,2024-06-06,2024,format: date shortened to year,,,
-46,Please Please Please,chart_peak,1,unknown,value changed,pending_audit,,peak to be checked against archived TikTok Billboard Top 50 pages
+46,Please Please Please,chart_peak,1,unknown,value changed,correction right: original value was wrong,audit/data/peak_comparison.csv,archived peak: 2; checked against 75 of 77 archived weekly TikTok Billboard Top 50 charts
 46,Please Please Please,platform_genre,Pop,Pop (Apple Music),format: source platform added to label,,,
 46,Please Please Please,evidence_file,046.png,evidence/046.png,format: folder added to path,,,
 47,Taste,release_year,2024-08-23,2024,format: date shortened to year,,,
 47,Taste,platform_genre,Pop,Pop (Apple Music),format: source platform added to label,,,
 47,Taste,evidence_file,047.png,evidence/047.png,format: folder added to path,,,
 48,Collide,release_year,2014-08-25,2014,format: date shortened to year,,,
-48,Collide,chart_peak,1,unknown,value changed,pending_audit,,peak to be checked against archived TikTok Billboard Top 50 pages
+48,Collide,chart_peak,1,unknown,value changed,correction right: original value was wrong,audit/data/peak_comparison.csv,archived peak: not found; checked against 75 of 77 archived weekly TikTok Billboard Top 50 charts
 48,Collide,platform_genre,R&B/Soul,R&B/Soul (Apple Music),format: source platform added to label,,,
 48,Collide,evidence_file,048.png,evidence/048.png,format: folder added to path,,,
 49,Her Way,release_year,2014-07-29,2014,format: date shortened to year,,,
-49,Her Way,chart_peak,1,unknown,value changed,pending_audit,,peak to be checked against archived TikTok Billboard Top 50 pages
+49,Her Way,chart_peak,1,unknown,value changed,correction right: original value was wrong,audit/data/peak_comparison.csv,archived peak: not found; checked against 75 of 77 archived weekly TikTok Billboard Top 50 charts
 49,Her Way,platform_genre,R&B/Soul,R&B/Soul (Apple Music),format: source platform added to label,,,
 49,Her Way,evidence_file,049.png,evidence/049.png,format: folder added to path,,,
 50,Pretty Little Baby,release_year,1961-07-01,1961,format: date shortened to year,,,

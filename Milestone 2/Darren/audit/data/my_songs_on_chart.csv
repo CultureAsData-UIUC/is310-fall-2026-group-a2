@@ -1,0 +1,51 @@
+item_id,song_title,artist,weeks_found,best_rank,weeks_at_no1_found,first_week_found,last_week_found,wikipedia_first_week_at_no1,wikipedia_weeks_at_no1
+1,SkeeYee,Sexyy Red,8,1,1,2023-09-16,2023-11-04,2023-09-14,1
+2,Wassup Gwayy,FamousSally & YB,11,1,2,2023-09-23,2023-12-02,2023-09-23,2
+3,Sky,Playboi Carti,13,1,2,2023-10-07,2025-02-08,2023-10-07,2
+4,My Love Mine All Mine,Mitski,34,1,6,2023-09-30,2024-06-01,2023-10-14,6
+5,Mr. Take Ya Bitch,Lil Mabu and chriseanrock,13,1,2,2023-10-28,2024-01-20,2023-11-04,2
+6,Surround Sound,"JID, 21 Savage and Baby Tate",11,1,2,2023-11-25,2024-02-03,2023-12-16,2
+7,All I Want for Christmas Is You,Mariah Carey,19,1,2,2023-11-11,2025-01-04,2023-12-30,2
+8,Misty,Lesley Gore,5,1,1,2024-01-06,2024-02-03,2024-01-13,1
+9,Never Lose Me,Flo Milli,24,1,4,2023-12-16,2024-08-03,2024-01-20,4
+10,Dance You Outta My Head,Cat Janice,19,1,1,2024-02-10,2024-06-15,2024-02-17,1
+11,What You Won't Do for Love,Bobby Caldwell,11,1,1,2024-02-24,2024-05-04,2024-02-24,1
+12,End of Beginning,Djo,18,1,2,2024-02-24,2025-01-11,2024-03-02,2
+13,Carnival,¥$ featuring Rich the Kid and Playboi Carti,15,1,2,2024-03-02,2024-06-08,2024-03-09,2
+14,Someday I'll Get It,Alek Olsen,9,1,4,2024-03-23,2024-05-18,2024-03-30,4
+15,Tell Ur Girlfriend,Lay Bankz,16,1,3,2024-04-20,2024-08-03,2024-04-27,3
+16,Million Dollar Baby,Tommy Richman,29,1,10,2024-05-11,2024-12-07,2024-05-18,10
+17,Champagne Coast,Blood Orange,30,1,1,2024-07-06,2025-03-01,2024-07-27,1
+18,Juna,Clairo,6,1,1,2024-07-27,2024-08-31,2024-08-03,1
+19,Alibi,"Sevdaliza, Pabllo Vittar, and Yseult",9,1,1,2024-07-20,2024-09-14,2024-08-10,1
+20,Kehlani,Jordan Adetunji,15,1,2,2024-06-15,2024-09-21,2024-08-17,2
+21,Symphony,Clean Bandit featuring Zara Larsson,6,1,3,2024-08-31,2024-10-05,2024-08-31,3
+22,Disco,Surf Curse,8,1,1,2024-08-24,2024-10-12,2024-09-21,1
+23,Rollin',BabyChiefDoit,4,1,1,2024-09-21,2024-10-12,2024-09-28,1
+24,Forever Young,Alphaville,15,1,1,2024-08-03,2024-11-23,2024-10-05,1
+25,Maps,Yeah Yeah Yeahs,13,1,6,2024-10-05,2025-01-11,2024-10-12,8
+26,Whatchu Kno About Me,GloRilla and Sexyy Red,14,1,1,2024-11-02,2025-02-01,2024-11-30,1
+27,Rock,Stepz,15,1,1,2024-11-09,2025-02-15,2024-12-07,1
+28,Like a Prayer (Choir Version),I'll Take You There Choir,5,1,1,2024-12-14,2025-01-11,2024-12-21,1
+29,Paper Planes,M.I.A.,12,1,2,2024-12-14,2025-03-01,2024-12-28,2
+30,Last Christmas,Wham!,18,1,1,2023-11-11,2025-01-04,2025-01-04,1
+31,DTMF,Bad Bunny,4,1,1,2025-01-18,2025-02-08,2025-01-18,1
+32,Tell On Me,Supa King featuring Kevin Gates,4,1,2,2025-01-25,2025-02-15,2025-01-25,2
+33,She Will,Lil Wayne featuring Drake,4,1,1,2025-02-01,2025-03-01,2025-02-08,1
+34,Again,Fetty Wap,4,1,1,2025-02-08,2025-03-01,2025-02-15,1
+35,Not Like Us,Kendrick Lamar,20,1,2,2024-05-18,2025-03-01,2025-02-22,2
+36,Nasty,Tinashe,17,2,0,2024-05-25,2024-09-14,,
+37,Beautiful Things,Benson Boone,18,2,0,2024-02-10,2024-06-08,,
+38,BIRDS OF A FEATHER,Billie Eilish,27,3,0,2024-06-01,2025-02-22,,
+39,Hell N Back,Bakar (feat. Summer Walker),10,2,0,2024-01-13,2024-06-01,,
+40,i like the way you kiss me,Artemas,13,2,0,2024-04-06,2024-06-29,,
+41,Pink Lemonade (Str8 Reload),LeoStayTrill & Mr Reload It,12,3,0,2024-07-13,2024-09-28,,
+42,Gata Only,FloyyMenor & Cris Mj,25,5,0,2024-03-16,2024-09-07,,
+43,Pedro,Jaxomy & Agatino Romero & Raffaella Carrà,9,5,0,2024-04-27,2024-06-22,,
+44,La Diabla,Xavi,7,7,0,2023-12-23,2024-02-03,,
+45,Espresso,Sabrina Carpenter,9,17,0,2024-05-25,2024-07-20,,
+46,Please Please Please,Sabrina Carpenter,13,2,0,2024-06-15,2024-09-07,,
+47,Taste,Sabrina Carpenter,4,3,0,2024-08-31,2024-09-21,,
+48,Collide,Justine Skye,0,,0,,,,
+49,Her Way,PARTYNEXTDOOR,0,,0,,,,
+50,Pretty Little Baby,Connie Francis,0,,0,,,,

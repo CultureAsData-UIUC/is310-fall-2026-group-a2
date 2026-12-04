@@ -9,6 +9,8 @@ Reads:
     the same file at commit BEFORE_AI   my values before Claude's corrections (from git history)
     songs_to_collect.md                 my selection list (first week at No. 1, weeks at No. 1)
     data/verified_release_dates.csv     release dates I looked up myself to check the corrections
+    data/category_review.csv            my revised tiktok_use for songs first coded `other`
+    audit/data/peak_comparison.csv      each song's peak on the archived TikTok Billboard Top 50 (see audit/)
 
 Writes (nothing is overwritten):
     data/tiktok_fragments_v2.csv        one row per song, original and corrected values side by side
@@ -82,8 +84,8 @@ NO1_YEAR_END = {
     24: [GL + (9, "musicweek_2024", "")],
 }
 
-# Chart peaks Claude changed; their real peaks will come from the archived weekly charts (audit).
-PENDING_AUDIT_NOTE = "peak to be checked against archived TikTok Billboard Top 50 pages"
+# Chart peaks are checked against the archived weekly charts collected in audit/.
+ARCHIVE_NOTE = "checked against 75 of 77 archived weekly TikTok Billboard Top 50 charts"
 
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
@@ -120,6 +122,10 @@ def main():
     before = read_csv_text(git_version(BEFORE_AI))
     current = read_csv_text(CURRENT.read_text(encoding="utf-8"))
     no1 = no1_list()
+    recoded = {r["item_id"]: r["my_tiktok_use_v2"] for r in csv.DictReader(
+        (HERE / "data" / "category_review.csv").open(encoding="utf-8")) if r["my_tiktok_use_v2"]}
+    archive_path = HERE / "audit" / "data" / "peak_comparison.csv"
+    archive = {r["item_id"]: r for r in csv.DictReader(archive_path.open(encoding="utf-8"))} if archive_path.exists() else {}
     verified = {r["item_id"]: r for r in csv.DictReader(
         (HERE / "data" / "verified_release_dates.csv").open(encoding="utf-8"))}
 
@@ -147,8 +153,11 @@ def main():
                 entry["verified_source"] = v["verified_source"]
                 entry["note"] = f"checked release date: {v['release_date_verified']}"
             elif field == "chart_peak":
-                entry["verified"] = "pending_audit"
-                entry["note"] = PENDING_AUDIT_NOTE
+                peak = archive.get(item_id, {}).get("archived_peak", "")
+                entry["verified"] = ("correction right: original value was wrong" if peak and peak != old.get(field)
+                                     else "pending_audit")
+                entry["verified_source"] = "audit/data/peak_comparison.csv" if peak else ""
+                entry["note"] = f"archived peak: {peak}; {ARCHIVE_NOTE}" if peak else ""
             log.append(entry)
 
     # 2. One row per song, original and corrected values side by side
@@ -177,12 +186,17 @@ def main():
             "release_date_verified": verified.get(item_id, {}).get("release_date_verified", ""),
             "chart_peak_original": old["chart_peak"],
             "chart_peak_corrected": row["chart_peak"],
+            "chart_peak_archive": archive.get(item_id, {}).get("archived_peak", ""),
+            "chart_weeks_archive": archive.get(item_id, {}).get("archived_weeks", ""),
             "first_week_at_no1": first_week,
             "weeks_at_no1": weeks,
         }
         for field, value in row.items():
             if field not in ("item_id", "song_title", "artist", "release_year", "chart_peak"):
                 out[field] = value
+            if field == "tiktok_use":
+                # v1 = my first coding; v2 = after reviewing every `other`
+                out["tiktok_use_v2"] = recoded.get(item_id, value)
         checks, notes = [], []
         if item_id in verified:
             v = verified[item_id]
@@ -190,8 +204,9 @@ def main():
             checks.append("release_year: " + ("yes" if agrees else "disagree"))
             notes.append(v["note"])
         if old["chart_peak"] != row["chart_peak"]:
-            checks.append("chart_peak: pending_audit")
-            notes.append(PENDING_AUDIT_NOTE)
+            peak = archive.get(item_id, {}).get("archived_peak", "")
+            checks.append("chart_peak: original wrong, archived peak " + peak if peak else "chart_peak: pending_audit")
+            notes.append(ARCHIVE_NOTE)
         out["correction_verified"] = "; ".join(checks)
         out["correction_note"] = "; ".join(notes)
         out_rows.append(out)

@@ -1,0 +1,3 @@
+# Downloaded Billboard pages: large, and Billboard's content, so not republished.
+# Rebuild them with: python collect_wayback.py (every capture URL is in data/).
+raw/
