@@ -13,7 +13,7 @@ Reads:
 Writes (nothing is overwritten):
     data/tiktok_fragments_v2.csv        one row per song, original and corrected values side by side
     data/ai_corrections_log.csv         every cell Claude changed, one row per change
-    data/song_lists.csv                 every list a song came from, one row per song and list
+    data/list_origins.csv                 every list a song came from, one row per song and list
 
 Run from this folder:  python3 build_v2_dataset.py
 """
@@ -32,33 +32,54 @@ AFTER_AI = "0d11057"    # "Add Apple Music as genre source" (2026-11-02), the co
 SOURCES = {
     "wikipedia": "https://en.wikipedia.org/wiki/TikTok_Billboard_Top_50",
     "rotd_2024": "https://www.recordoftheday.com/news-and-press/year-on-tiktok-music-report-2024",
-    "tiktok_us_2024": "https://newsroom.tiktok.com/en-us/year-on-tiktok-2024",
-    "blavity_2023": "https://blavity.com/tiktoks-top-songs-of-2023-led-by-justine-skye-toosii-doechii",
+    "musicweek_2024": "https://musicweek.com/digital/read/tiktok-s-2024-year-end-report-reveals-key-role-in-chart-results-and-artist-breakthroughs/090992",
+    "tiktok_us_2024": "https://newsroom.tiktok.com/year-on-tiktok-2024",
+    "dmn_us_2024": "https://www.digitalmusicnews.com/2024/12/04/tiktok-trends-top-tracks-of-2024/",
+    "tiktok_2023": "https://newsroom.tiktok.com/year-on-tiktok-2023?lang=en",
     "tiktok_2025": "https://newsroom.tiktok.com/tiktok-reveals-the-top-artists-and-songs-of-2025?lang=en",
+    "hypebeast_2025": "https://hypebeast.com/2025/12/tiktok-music-recap-2025-global-artist-of-the-year-katseye-enhypen-bad-bunny-stray-kids-taylor-swift-lady-gaga-doechii-anxiety",
 }
 
-# Comparison set (songs 36-50): typed from the "TikTok list it comes from" column of songs_to_collect.md.
+# TikTok year-end lists, checked on 2026-12-03 against the sources above.
+# The 2024 UK and Global orders (Record of the Day) match the Music Week report.
+# The 2024 US ranks come from Digital Music News, because TikTok's own post gives no ranks.
 # (list_name, list_year, geography, list_rank, source_key, note)
+UK = ("Year on TikTok Top Tracks", 2024, "UK")
+GL = ("Year on TikTok Top Tracks", 2024, "Global")
+US = ("Year on TikTok Top Songs", 2024, "US")
+
+# Comparison set (songs 36-50): the list each song was selected from, plus other lists it appears on.
 COMPARISON_LISTS = {
-    36: [("Year on TikTok Top Tracks", 2024, "UK", 1, "rotd_2024", ""),
-         ("Year on TikTok Top Tracks", 2024, "Global", 7, "rotd_2024", "")],
-    37: [("Year on TikTok Top Tracks", 2024, "UK", 3, "rotd_2024", ""),
-         ("Year on TikTok Top Tracks", 2024, "Global", 10, "rotd_2024", "")],
-    38: [("Year on TikTok Top Tracks", 2024, "UK", 7, "rotd_2024", ""),
-         ("Year on TikTok Top Tracks", 2024, "Global", 8, "rotd_2024", "")],
-    39: [("Year on TikTok Top Tracks", 2024, "UK", 8, "rotd_2024", "")],
-    40: [("Year on TikTok Top Tracks", 2024, "UK", 9, "rotd_2024", "")],
-    41: [("Year on TikTok Top Tracks", 2024, "UK", 10, "rotd_2024", "")],
-    42: [("Year on TikTok Top Tracks", 2024, "Global", 1, "rotd_2024", "")],
-    43: [("Year on TikTok Top Tracks", 2024, "Global", 2, "rotd_2024", "")],
-    44: [("Year on TikTok Top Tracks", 2024, "Global", 6, "rotd_2024", "")],
-    45: [("Year on TikTok", 2024, "US", "", "tiktok_us_2024", "named among hits behind the top US artist; no rank given")],
-    46: [("Year on TikTok", 2024, "US", "", "tiktok_us_2024", "named among hits behind the top US artist; no rank given")],
-    47: [("Year on TikTok", 2024, "US", "", "tiktok_us_2024", "named among hits behind the top US artist; no rank given")],
-    48: [("TikTok top songs", 2023, "US", 1, "blavity_2023", "secondary source; check against TikTok's own announcement")],
-    49: [("TikTok top songs", 2023, "unknown", "", "blavity_2023", "named as revived through a sped-up version; no rank given")],
-    50: [("TikTok top songs", 2025, "US", 1, "tiktok_2025", "after the TikTok Billboard Top 50 ended"),
-         ("TikTok top songs", 2025, "Global", 1, "tiktok_2025", "after the TikTok Billboard Top 50 ended")],
+    36: [UK + (1, "rotd_2024", ""), GL + (7, "rotd_2024", "")],
+    37: [UK + (3, "rotd_2024", ""), GL + (10, "rotd_2024", "")],
+    38: [UK + (7, "rotd_2024", ""), GL + (8, "rotd_2024", ""), US + (7, "dmn_us_2024", "added when checking sources")],
+    39: [UK + (8, "rotd_2024", "")],
+    40: [UK + (9, "rotd_2024", "")],
+    41: [UK + (10, "rotd_2024", "")],
+    42: [GL + (1, "rotd_2024", ""), US + (10, "dmn_us_2024", "added when checking sources")],
+    43: [GL + (2, "rotd_2024", "")],
+    44: [GL + (6, "rotd_2024", "")],
+    45: [("Year on TikTok Top Artists", 2024, "US", "", "tiktok_us_2024", "named among the hits behind the No. 1 US artist; not in the US Top 10 Songs")],
+    46: [("Year on TikTok Top Artists", 2024, "US", "", "tiktok_us_2024", "named among the hits behind the No. 1 US artist; not in the US Top 10 Songs")],
+    47: [("Year on TikTok Top Artists", 2024, "US", "", "tiktok_us_2024", "named among the hits behind the No. 1 US artist; not in the US Top 10 Songs")],
+    48: [("Year on TikTok Top Songs", 2023, "US", 1, "tiktok_2023", "listed as Collide (more sped up)"),
+         ("Year on TikTok Top Songs", 2023, "Global", 3, "tiktok_2023", "listed as Collide (more sped up); added when checking sources")],
+    49: [("Year on TikTok Top Songs", 2023, "US", 3, "tiktok_2023", "listed as Her Way (Sped Up)")],
+    50: [("TikTok Top Songs", 2025, "Global", 1, "tiktok_2025", "after the TikTok Billboard Top 50 ended"),
+         ("TikTok Top Songs", 2025, "US", 1, "hypebeast_2025", "after the TikTok Billboard Top 50 ended; secondary source")],
+}
+
+# No. 1 songs (1-35) that also appear on a 2024 year-end list. Found when checking the sources above.
+# The 2023 US and Global lists contain none of the No. 1 songs; the 2025 lists were not checked for them.
+NO1_YEAR_END = {
+    9: [US + (5, "dmn_us_2024", ""), UK + (4, "musicweek_2024", "")],
+    12: [UK + (6, "musicweek_2024", "")],
+    13: [US + (2, "dmn_us_2024", "")],
+    15: [US + (3, "dmn_us_2024", ""), GL + (5, "musicweek_2024", "")],
+    16: [US + (1, "dmn_us_2024", "listed as Million Dollar Baby (VHS)"), UK + (5, "musicweek_2024", ""), GL + (4, "musicweek_2024", "")],
+    17: [US + (6, "dmn_us_2024", ""), UK + (2, "musicweek_2024", "")],
+    19: [GL + (3, "musicweek_2024", "")],
+    24: [GL + (9, "musicweek_2024", "")],
 }
 
 # Chart peaks Claude changed; their real peaks will come from the archived weekly charts (audit).
@@ -181,13 +202,13 @@ def main():
         list_rows.append({"item_id": item_id, "list_name": "TikTok Billboard Top 50", "list_year": first_week[:4],
                           "geography": "US", "list_rank": 1, "list_date": first_week,
                           "source": SOURCES["wikipedia"], "note": f"{weeks} week(s) at No. 1"})
-    for item_id, entries in COMPARISON_LISTS.items():
+    for item_id, entries in list(NO1_YEAR_END.items()) + list(COMPARISON_LISTS.items()):
         for name, year, geo, rank, key, note in entries:
             list_rows.append({"item_id": item_id, "list_name": name, "list_year": year, "geography": geo,
                               "list_rank": rank, "list_date": "", "source": SOURCES[key], "note": note})
 
     for path, rows in [("tiktok_fragments_v2.csv", out_rows), ("ai_corrections_log.csv", log),
-                       ("song_lists.csv", list_rows)]:
+                       ("list_origins.csv", list_rows)]:
         with (HERE / "data" / path).open("w", newline="", encoding="utf-8") as f:
             writer = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
             writer.writeheader()
