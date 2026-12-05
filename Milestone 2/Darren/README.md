@@ -12,7 +12,7 @@ This folder holds a hand-made dataset of the fragments of 46 songs that circulat
 | See what one song-level code hides | `data/video_observations.csv` |
 | See the figures and summary tables | `analysis.ipynb` |
 | Read the audit | `audit/README.md` and `audit/maps_case_study.md` |
-| Read the argument | `data_essay_draft.md` |
+| Read the argument | `data-essay.qmd` |
 | See how this changed since Milestone 2 | `milestone2.md`, `instructor_feedback_milestone2.md` |
 
 ## Question
@@ -104,6 +104,25 @@ One row per song, 46 rows.
 | `shifted` | Same mood, unrelated situation |
 | `inverted` | The use contradicts the song's meaning |
 | `unclear` | The top videos vary too much to judge |
+
+**How I decided `meaning_shift`.** For each song I compared `original_theme` with what the top videos on its sound page were doing, and asked three questions in order.
+
+1. Do the top videos share one main use? If not, the song is `unclear`.
+2. Do the videos show the same situation the song is about? If so, it is `aligned`.
+3. If the situation is different, do the videos keep the song's mood or turn it around? Keeping the mood is `shifted`, and turning it around is `inverted`.
+
+| Code | Count | Example | Why |
+|---|---|---|---|
+| `aligned` | 18 | "BIRDS OF A FEATHER," Billie Eilish | A song about devotion, used for videos about loving someone |
+| `aligned` | | "Forever Young," Alphaville | A song about youth and nostalgia, used for videos about the creators' own youth |
+| `shifted` | 14 | "Maps," Yeah Yeah Yeahs | A song about longing, used for face-filter jokes and a dance. The playful energy stays, the love story is gone |
+| `shifted` | | "What You Won't Do for Love," Bobby Caldwell | A song about devotion, used for transition videos. The smooth mood stays, the situation changes |
+| `inverted` | 2 | "Beautiful Things," Benson Boone | A song about fearing the loss of someone, used to show off the creator's children and family |
+| `inverted` | | "Disco," Surf Curse | A song about isolation and escapism, used for couples dancing together happily |
+| `unclear` | 12 | "Espresso," Sabrina Carpenter | Dance challenges and live clips, with no main use to compare against |
+| `unclear` | | "End of Beginning," Djo | A borderline case. The song is about moving on, and the videos show personal progress stories. They seemed close, but I could not decide between `aligned` and `shifted` |
+
+Dance videos for songs about confidence or flexing, such as "SkeeYee," were coded `aligned`, because dancing performs the same bravado the lyrics describe. Someone who reads dance as a different situation from the lyrics could code these as `shifted`. That is the most common place where another coder might disagree with me.
 
 ## Video observations: `data/video_observations.csv`
 
