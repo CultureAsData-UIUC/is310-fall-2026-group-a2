@@ -25,7 +25,7 @@ import re
 import subprocess
 from pathlib import Path
 
-HERE = Path(__file__).parent
+HERE = Path(__file__).resolve().parent.parent   # the Darren folder (this script lives in code/)
 CURRENT = HERE / "data" / "tiktok_fragments.csv"
 REPO_PATH = "Milestone 2/Darren/data/tiktok_fragments.csv"
 BEFORE_AI = "62c27e1"   # "Complete 50 songs" (2026-11-02), last commit before Claude's corrections
@@ -104,7 +104,7 @@ def git_version(commit):
 def no1_list():
     """item_id -> (first week at No. 1, weeks at No. 1) from songs_to_collect.md."""
     result = {}
-    for line in (HERE / "songs_to_collect.md").read_text(encoding="utf-8").splitlines():
+    for line in (HERE / "milestone2" / "songs_to_collect.md").read_text(encoding="utf-8").splitlines():
         cells = [c.strip() for c in line.strip().strip("|").split("|")]
         if len(cells) == 6 and cells[1].isdigit() and DATE.match(cells[4]):
             result[cells[1]] = (cells[4], cells[5])

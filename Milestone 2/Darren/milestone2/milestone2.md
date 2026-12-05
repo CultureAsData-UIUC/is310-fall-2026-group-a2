@@ -1,3 +1,5 @@
+> *Note (December 2026): this is the Milestone 2 document, kept as a record. File paths below describe the folder as it was then. Scripts are now in `code/`; see the [current README](../README.md).*
+
 # TikTok Song Fragments by Darren Jin
 ## 1. Custom Dataset
 

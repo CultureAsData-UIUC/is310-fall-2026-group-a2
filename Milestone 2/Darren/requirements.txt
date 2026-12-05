@@ -1,1 +1,6 @@
 rich
+requests
+beautifulsoup4
+pandas
+matplotlib
+jupyter

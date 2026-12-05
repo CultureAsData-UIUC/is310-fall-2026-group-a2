@@ -36,9 +36,9 @@ To see what a song-level code hides, I added a small video-level dataset. It cov
 
 "SkeeYee," by contrast, I had coded `dance` in October. In December, four of its first five videos were memes. Nothing about my October coding was wrong; the sound page had changed underneath it. A song-level code is a snapshot of one day, which is why every row carries the date I checked it. Seeing the same sound move from choreography to reaction clips in two months showed me how fast a trend turns over. If I ran this again, I would code the top videos at every check, not just once, so the change itself would become data.
 
-![Bar chart comparing my first and revised tiktok_use codes; the 14 songs in other become 11 mixed, 2 fan_edit and 1 family.](figures/fig1_tiktok_use_v1_v2.png)
+![Bar chart comparing my first and revised tiktok_use codes; the 14 songs in other become 11 mixed, 2 fan_edit and 1 family.](images/fig1_tiktok_use_v1_v2.png)
 
-*Figure 1. `tiktok_use` codes before and after review. Most of `other` meant "no single use." Data from `analysis.ipynb`.*
+*Figure 1. `tiktok_use` codes before and after review. Most of `other` meant "no single use." Data from `notebooks/analysis.ipynb`.*
 
 ## Auditing Existing Culture as Data
 
@@ -48,11 +48,11 @@ The chart was my source of songs, so I audited it as a dataset. Billboard discon
 
 Those two missing weeks are not random. They are two of the eight weeks "Maps" spent at No. 1. The archive shows six; Billboard's articles, which mention "Maps" leading the chart "dating back to the Oct. 19 ranking," supply the rest. A record of what TikTok made popular now depends on a non-profit's crawler and on journalism that happens to repeat the numbers.
 
-![Timeline of the 77 weekly charts; 75 are archived and the weeks of Oct. 19 and Oct. 26, 2024 are missing.](figures/fig2_archived_weeks.png)
+![Timeline of the 77 weekly charts; 75 are archived and the weeks of Oct. 19 and Oct. 26, 2024 are missing.](images/fig2_archived_weeks.png)
 
 *Figure 2. Weekly TikTok Billboard Top 50 charts that survive in the Wayback Machine. Data from `audit/data/chart_weeks.csv`.*
 
-![Line chart of the weekly rank of Maps from October 2024 to January 2025, with the two missing No. 1 weeks shown as hollow markers.](figures/fig3_maps_run.png)
+![Line chart of the weekly rank of Maps from October 2024 to January 2025, with the two missing No. 1 weeks shown as hollow markers.](images/fig3_maps_run.png)
 
 *Figure 3. "Maps" on the chart. Hollow markers are weeks with no archived chart, where Billboard's articles report it at No. 1. Data from `audit/data/chart_entries.csv`.*
 
@@ -83,7 +83,7 @@ After stitching 75 surviving weekly charts back together and filling the two mis
 - **Group repository:** [is310-fall-2026-group-a2](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a2)
 - **Custom dataset:** [tiktok_fragments_v2.csv](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a2/blob/main/Milestone%202/Darren/data/tiktok_fragments_v2.csv) and [video_observations.csv](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a2/blob/main/Milestone%202/Darren/data/video_observations.csv)
 - **Audit data and code:** [audit folder](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a2/tree/main/Milestone%202/Darren/audit)
-- **Notebook and code:** [analysis.ipynb](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a2/blob/main/Milestone%202/Darren/analysis.ipynb) and [build_v2_dataset.py](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a2/blob/main/Milestone%202/Darren/build_v2_dataset.py)
+- **Notebook and code:** [analysis.ipynb](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a2/blob/main/Milestone%202/Darren/notebooks/analysis.ipynb) and [build_v2_dataset.py](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a2/blob/main/Milestone%202/Darren/code/build_v2_dataset.py)
 - **Documentation:** [README.md](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a2/blob/main/Milestone%202/Darren/README.md)
 - **License and reuse conditions:** Data and documentation are shared under CC BY 4.0 and code under the MIT License. Lyric excerpts and screenshots belong to their owners and are not covered. Video screenshots are kept privately because they show creators' faces and usernames. Read the interpretive fields as my judgments on the dates recorded.
 - **Suggested citation:** Jin, D. (2026). *TikTok song fragments dataset and audit* [Data set and essay]. IS 310 Group A2, University of Illinois Urbana-Champaign. https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a2/tree/main/Milestone%202/Darren

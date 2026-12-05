@@ -1,3 +1,4 @@
+# Run from the Darren folder:  python code/analyze_dataset.py
 import csv
 from pathlib import Path
 

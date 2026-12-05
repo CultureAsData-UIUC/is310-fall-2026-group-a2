@@ -85,5 +85,5 @@ pip install requests beautifulsoup4
 python collect_wayback.py      # needs the internet; about 15 minutes; rerun if it stops
 python parse_charts.py
 python compare_sources.py
-cd .. && python build_v2_dataset.py   # adds the archived peaks to the main dataset
+cd .. && python code/build_v2_dataset.py   # adds the archived peaks to the main dataset
 ```

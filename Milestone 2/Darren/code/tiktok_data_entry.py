@@ -1,3 +1,4 @@
+# Run from the Darren folder:  python code/tiktok_data_entry.py
 import csv
 from datetime import date
 from pathlib import Path

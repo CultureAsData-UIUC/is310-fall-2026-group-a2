@@ -10,10 +10,28 @@ This folder holds a hand-made dataset of the fragments of 46 songs that circulat
 |---|---|
 | Use the main dataset | `data/tiktok_fragments_v2.csv` (fields below) |
 | See what one song-level code hides | `data/video_observations.csv` |
-| See the figures and summary tables | `analysis.ipynb` |
+| See the figures and summary tables | `notebooks/analysis.ipynb` |
 | Read the audit | `audit/README.md` and `audit/maps_case_study.md` |
 | Read the argument | `data-essay.qmd` |
-| See how this changed since Milestone 2 | `milestone2.md`, `instructor_feedback_milestone2.md` |
+| See how this changed since Milestone 2 | `milestone2/` |
+
+## Folder layout
+
+```
+README.md            this file
+data-essay.qmd       final data essay
+ai-chat-log.md       AI use statement
+requirements.txt     Python packages for every script and the notebook
+data/                the datasets and their supporting tables
+audit/               the TikTok Billboard Top 50 audit (scripts, data, write-up)
+code/                data entry tool, v2 builder, Milestone 2 summary script
+notebooks/           analysis notebook that makes the essay's figures
+images/              figures used in the essay
+evidence/            screenshots of the 46 TikTok sound pages
+milestone2/          Milestone 2 documentation and instructor feedback, kept as a record
+```
+
+**To run:** from this folder, `pip install -r requirements.txt`. Run scripts from here, for example `python code/build_v2_dataset.py`. Open the notebook from `notebooks/`.
 
 ## Question
 
@@ -35,10 +53,10 @@ What happens to a song's artistic context and lyrical meaning when TikTok turns 
 
 **1. Material → working representation.** For each song I opened its sound page in the TikTok mobile app (the website cannot search sounds), saved a screenshot, transcribed the circulating lyric, found where it falls in the full song, and noted how the top videos used it.
 
-**2. Working representation → structured data.** I entered each song with `tiktok_data_entry.py`, a command-line tool that fills in title, artist and chart peak from the selection list and only accepts the fixed category options below.
+**2. Working representation → structured data.** I entered each song with `code/tiktok_data_entry.py`, a command-line tool that fills in title, artist and chart peak from the selection list and only accepts the fixed category options below.
 
 **3. Revision (after Milestone 2).** I kept every original value and added revised values beside it, never over it:
-- `build_v2_dataset.py` separates my original values from values Claude corrected, logs every changed cell (`data/ai_corrections_log.csv`), adds my own checks of release dates and the audit's chart peaks, and adds the list each song came from (`data/list_origins.csv`).
+- `code/build_v2_dataset.py` separates my original values from values Claude corrected, logs every changed cell (`data/ai_corrections_log.csv`), adds my own checks of release dates and the audit's chart peaks, and adds the list each song came from (`data/list_origins.csv`).
 - I reviewed every song first coded `other` (`data/category_review.csv`) and added `tiktok_use_v2`.
 - For 7 songs I coded the first five visible videos one by one (`data/video_observations.csv`).
 
@@ -137,7 +155,7 @@ Screenshots of these 35 videos are **kept privately** and not published, because
 | File | Contents |
 |---|---|
 | `data/song_list.csv` | The 50 selected songs, read by the entry tool |
-| `songs_to_collect.md` | Selection list with sources |
+| `milestone2/songs_to_collect.md` | Selection list with sources |
 | `data/excluded_songs.csv` | The 4 songs with no sound page, and why |
 | `data/list_origins.csv` | Every list each song appears on: list, year, geography, rank, source (70 rows) |
 | `data/ai_corrections_log.csv` | Every cell Claude changed (145) and whether I verified it |
@@ -168,7 +186,7 @@ Screenshots of these 35 videos are **kept privately** and not published, because
 - `viral_lyrics` holds short lyric excerpts that remain under the songwriters' copyright; quote them for research and commentary, do not republish them in bulk.
 - Screenshots in `evidence/` show TikTok's interface and video thumbnails; use them as evidence for this dataset, not as images to redistribute.
 - Treat the interpretive fields as my judgments on the date in `date_accessed` or `observed_date`, not as labels.
-- To rebuild the derived files: `python build_v2_dataset.py`; to rerun the figures: `analysis.ipynb`; the audit has its own steps in `audit/README.md`.
+- To rebuild the derived files: `python code/build_v2_dataset.py`; to rerun the figures: `notebooks/analysis.ipynb`; the audit has its own steps in `audit/README.md`.
 
 **Cite as:** Jin, Darren (Hongju). *TikTok Song Fragments: Dataset and Audit*. IS 310 Group A2 repository, University of Illinois Urbana-Champaign, 2026.
 
