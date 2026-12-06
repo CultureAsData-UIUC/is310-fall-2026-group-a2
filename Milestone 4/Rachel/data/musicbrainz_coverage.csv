@@ -1,0 +1,4 @@
+ID,Song Title,Song URL,Entity Type,API Status,API Title,Release ID,Release Date,Country,Release Status,Record Labels,Recording ID,Artist Credits,Track Match,Recording Release Returned,Release Group ID,First Release Date,Primary Type,Group Releases Returned
+1,The Way,https://musicbrainz.org/release/ac0e6fbc-29d0-47a7-974c-fb84babbd578,release,200,The Way,ac0e6fbc-29d0-47a7-974c-fb84babbd578,2013-03-26,US,Official,Republic Records,7cb669da-e2a9-4557-bf61-2f64d7b98fa1,Ariana Grande; Mac Miller,Title Matched,,,,,
+2,Right There,https://musicbrainz.org/recording/3b514ba7-7f14-4dd7-b2f5-377057aa5d17,recording,200,Right There,,,,,,3b514ba7-7f14-4dd7-b2f5-377057aa5d17,Ariana Grande; Big Sean,,25.0,,,,
+11,boyfriend,https://musicbrainz.org/release-group/80465fe3-0016-4fc9-abbf-c2053f59de15,release-group,200,boyfriend,,,,,,,Ariana Grande; Social House,,,80465fe3-0016-4fc9-abbf-c2053f59de15,2019-08-01,Single,12.0
