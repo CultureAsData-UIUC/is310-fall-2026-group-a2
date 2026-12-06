@@ -81,12 +81,12 @@ After stitching 75 surviving weekly charts back together and filling the two mis
 ## Reproducibility and Reuse
 
 - **Group repository:** [is310-fall-2026-group-a2](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a2)
-- **Custom dataset:** [tiktok_fragments_v2.csv](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a2/blob/main/Milestone%202/Darren/data/tiktok_fragments_v2.csv) and [video_observations.csv](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a2/blob/main/Milestone%202/Darren/data/video_observations.csv)
-- **Audit data and code:** [audit folder](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a2/tree/main/Milestone%202/Darren/audit)
-- **Notebook and code:** [analysis.ipynb](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a2/blob/main/Milestone%202/Darren/notebooks/analysis.ipynb) and [build_v2_dataset.py](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a2/blob/main/Milestone%202/Darren/code/build_v2_dataset.py)
-- **Documentation:** [README.md](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a2/blob/main/Milestone%202/Darren/README.md)
+- **Custom dataset:** [tiktok_fragments_v2.csv](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a2/blob/main/Milestone%204/Darren/data/tiktok_fragments_v2.csv) and [video_observations.csv](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a2/blob/main/Milestone%204/Darren/data/video_observations.csv)
+- **Audit data and code:** [audit folder](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a2/tree/main/Milestone%204/Darren/audit)
+- **Notebook and code:** [analysis.ipynb](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a2/blob/main/Milestone%204/Darren/notebooks/analysis.ipynb) and [build_v2_dataset.py](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a2/blob/main/Milestone%204/Darren/code/build_v2_dataset.py)
+- **Documentation:** [README.md](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a2/blob/main/Milestone%204/Darren/README.md)
 - **License and reuse conditions:** Data and documentation are shared under CC BY 4.0 and code under the MIT License. Lyric excerpts and screenshots belong to their owners and are not covered. Video screenshots are kept privately because they show creators' faces and usernames. Read the interpretive fields as my judgments on the dates recorded.
-- **Suggested citation:** Jin, D. (2026). *TikTok song fragments dataset and audit* [Data set and essay]. IS 310 Group A2, University of Illinois Urbana-Champaign. https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a2/tree/main/Milestone%202/Darren
+- **Suggested citation:** Jin, D. (2026). *TikTok song fragments dataset and audit* [Data set and essay]. IS 310 Group A2, University of Illinois Urbana-Champaign. https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a2/tree/main/Milestone%204/Darren
 
 ## Works Cited
 
