@@ -1,2 +1,2 @@
 Fianna: Revised the Mass Digitization folder to instead count as the Group A2 folder, created the group-work-log.md
-Darren: 
+Darren: Drafted the group planning document for Milestone 1, researched HathiTrust access and rights, Brewster Kahle's "Universal Access to All Knowledge," and streaming licensing for the group essay, and added scholarly citations to it; set up the Milestone 2 folder with a README and individual folders for each member; added the repository LICENSE MIT for code, CC BY 4.0 for data and documentation after the group agreed on it; drafted collective-principles.md with five principles, which each member added evidence from their projects

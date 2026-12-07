@@ -47,7 +47,7 @@ What happens to a song's artistic context and lyrical meaning when TikTok turns 
 | Full songs and lyrics (Genius) | Where the fragment sits in the song, and what the song is about | My reading, recorded as interpretation |
 | Apple Music | Genre label and release dates | Release dates I looked up are in `data/verified_release_dates.csv` |
 
-4 of the 50 selected songs had no findable TikTok sound page and are listed with the reason in `data/excluded_songs.csv`. Their absence is part of the data: one of them, "Alibi," was a No. 1 song and TikTok's No. 3 global song of 2024.
+4 of the 50 selected songs had no findable TikTok sound page and are listed with the reason in `data/excluded_songs.csv`. Their absence is part of the data: one of them, "Alibi," was a No. 1 song and TikTok's No. 3 global song of 2024 (TikTok Newsroom, "Year on TikTok 2024," December 4, 2024).
 
 ## How cultural material became data
 

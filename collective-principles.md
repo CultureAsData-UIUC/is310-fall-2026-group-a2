@@ -57,7 +57,7 @@ They cover published music data such as charts, metadata databases and platform 
 
 **Why it matters:** Platform data changes week to week, and it is often read through intermediaries such as mirrors, Wikipedia or the Wayback Machine. A value without a date and a source layer cannot be checked again.
 
-**Evidence:** Darren coded "SkeeYee" as a dance sound in October. By December, four of its first five videos were memes. His list of No. 1 songs came from Wikipedia, a secondary source, and only the archived chart pages confirmed it. Young (2022) shows that charts have long been a kind of metadata that culture is filed under, so a chart is itself a historical record with its own history.
+**Evidence:** Darren coded "SkeeYee" as a dance sound in October. By December, four of its first five videos were memes. His list of No. 1 songs came from Wikipedia, a secondary source, and only the archived chart pages confirmed it. Young (2022) describes charts as archives that "freeze for posterity a snapshot of what is popular" but also as "a finite and disposable form" replaced by the next chart (p. 74), so a chart is itself a record that can be lost.
 
 **Recommended practice:** Add an observed-date column and a source column to every dataset, and link to an archived copy of the page whenever possible.
 
@@ -85,4 +85,4 @@ Liu, A. Y., & Taneja, H. (2025). Visibility of K-pop in the U.S.: Global ranking
 
 Sadler, O. (2022). Defiant amplification or decontextualized commercialization? Protest music, TikTok, and social movements. *Social Media + Society, 8*(2). https://doi.org/10.1177/20563051221094769
 
-Young, L. C. (2022). Film box office charts and the metadata of culture. Transcript Verlag. https://doi.org/10.1515/9783839455616-003
+Young, L. C. (2022). Film box office charts and the metadata of culture. In M. Burkhardt, D. van Geenen, C. Gerlitz, S. Hind, T. Kaerlein, D. Lämmerhirt, & A. Volmar (Eds.), *Interrogating datafication: Towards a praxeology of data* (pp. 61–82). transcript Verlag. https://doi.org/10.14361/9783839455616-003
