@@ -1,0 +1,151 @@
+cc,week_end,rank,prev_rank,peak,appearances,streams,entry_status,track_id,title,artists,artist_uris,release_date
+br,2026-08-13,1,1,1,11,8311238,NO_CHANGE,2gbEvM5IwVIwJFpTVPUXV5,Cuida do Pet,Oldilla | Mc Iguinho Ct | MC Willian | Aaron Modesto | Mc Negão Original | DU'L | Dj Aladin GDB,spotify:artist:6sW5k31iA8sTy0i2goUKF9 | spotify:artist:3oAVbOfRvgOoCAEKnpohSo | spotify:artist:5eJi7nckPalxu8R7AAyfuO | spotify:artist:48yaM25WLHmQZXx5NN3DYH | spotify:artist:4LHTgACY32k94VDjenF0nP | spotify:artist:4bJqqUCbQmRxziUoxUz5mS | spotify:artist:1IVneWn4g15GupVFKwNdGJ,2026-05-29
+br,2026-08-13,2,2,1,21,6203056,NO_CHANGE,1wrA9K1P177mkPNt9BB2OZ,Peão Todo Tatuado,Jeninho | Mariana Fagundes,spotify:artist:6MV2UXdX8Pqy25rI7dl6os | spotify:artist:63yBOaK3N1kG2g1M5ZxBox,2026-03-06
+br,2026-08-13,3,3,2,8,6064036,NO_CHANGE,2zUC2BnjdVkB0OWvFQkKHa,Pau Pra Toda Obra,Mc Jacaré | MC Ryan SP | Mc IG | Mc Lele JP,spotify:artist:6qrqAYlS6lUj2BVXax7SZW | spotify:artist:75i9GaW2MJUgt4BkdUnuUY | spotify:artist:2q9wk5fkeU2C9CgCKdh4AN | spotify:artist:1mV9h1AwhRXSjBFcYpajgY,2026-06-19
+br,2026-08-13,4,4,4,18,5901704,NO_CHANGE,7gx504HCEsTgxmyPNov5Lh,Cadeira Cativa - Ao Vivo,Zé Neto & Cristiano,spotify:artist:487N2T9nIPEHrlTZLL3SQs,2026-09-03
+br,2026-08-13,5,5,1,47,5478892,NO_CHANGE,4V2rUOmaevK0C1bKAkeFf5,Eu Te Seguro - Ao Vivo,Panda | MJ Records,spotify:artist:5qIpstBGrGteJZg1xIvbiz | spotify:artist:0oAZhL6hFrM3YRr6QzjlOf,2025-10-23
+br,2026-08-13,6,6,2,21,4833904,NO_CHANGE,22bl3LPkCHQSBhCAdw8Jwk,Famoso Ímã | O poderoso chatão,Mc Lele JP | Mc Poze do Rodo | MC Leozinho ZS | DJ GORDINHO DA VF,spotify:artist:1mV9h1AwhRXSjBFcYpajgY | spotify:artist:28ie4NNTa2VW2QV4Zray8M | spotify:artist:6VyttZwyEMGBl90oGdKCB8 | spotify:artist:2isWi9fP3idxCaGPPEelEQ,2026-02-18
+br,2026-08-13,7,7,2,40,4585890,NO_CHANGE,6kaWah1Acn1dtNjAy6sm1p,Diário de um Cafajeste,DJ Oreia | Mc Lele JP | MC Meno K | MC Ryan SP | MC Tuto | Mc Negão Original,spotify:artist:1b8S7EPzdckRyIh0uSbOMI | spotify:artist:1mV9h1AwhRXSjBFcYpajgY | spotify:artist:1CbQrKvCpEnekM3QMGJtXK | spotify:artist:75i9GaW2MJUgt4BkdUnuUY | spotify:artist:6aoGgTKGqtsjj48ymcNs4Z | spotify:artist:4LHTgACY32k94VDjenF0nP,2025-11-06
+br,2026-08-13,8,28,8,2,4417504,MOVED_UP,5vKFOIYILoR6UfhxKeHXtX,Ta Pedindo Toma,MC Leozinho ZS | MC Murilo MT | Mc DR | DJ JHOW BEATS | MC RN do Capão | Mc Pelourinho,spotify:artist:6VyttZwyEMGBl90oGdKCB8 | spotify:artist:0KelBuBLAY4mPbrEdNtzlP | spotify:artist:02RhvXTIhg46MyWF8yN6GG | spotify:artist:4CpxOMOqIfPQmEet9UnWhe | spotify:artist:0ktgQZv6VIj48TP9VupyFB | spotify:artist:7xjBn5rLzBR2MsY3SN5odx,2026-07-27
+br,2026-08-13,9,11,9,11,4241644,MOVED_UP,5ooFbBHL6xleehCpWACc9M,Menos Foco Mais Ansiedade (Ce Ta Nervosa),dj andreoli | Mc Jacaré | MC Ryan SP | ZANOLINI | Mc Lele JP | MC LUUKY,spotify:artist:6Y7e2jet1yvaymbzwOn4Fa | spotify:artist:6qrqAYlS6lUj2BVXax7SZW | spotify:artist:75i9GaW2MJUgt4BkdUnuUY | spotify:artist:1wMfs3UxnvluH33Wfgieuc | spotify:artist:1mV9h1AwhRXSjBFcYpajgY | spotify:artist:70jpkgy5oGT4YjaGFpCpk7,2026-05-28
+br,2026-08-13,10,9,9,8,4212451,MOVED_DOWN,7xWcfrgPKzAsksWYdiLpy3,Só Com Ela - Ao Vivo,Murilo Huff | Matheus Fernandes,spotify:artist:3hq7WoPJsrRP0KMSLhUgRz | spotify:artist:37mqXU98U5GmH5ZDtlHM1c,2026-06-18
+global,2026-08-13,1,3,1,12,28999319,MOVED_UP,0kosUz0jePvjiz4ctmR6wL,Dai Dai,Shakira | Burna Boy,spotify:artist:0EmeFodog0BfCgMzAIvKQp | spotify:artist:3wcj11K77LjEY1PkEazffa,2026-05-14
+global,2026-08-13,2,1,1,11,25567007,MOVED_DOWN,3iy2QuCtCzpWnR6tia39AB,hate that i made you love me,Ariana Grande,spotify:artist:66CXWjxzNUsdJxJ2JdwvnR,2026-07-31
+global,2026-08-13,3,4,1,23,25267407,MOVED_UP,6QFCMUUq1T2Vf5sFUXcuQ7,Beauty And A Beat,Justin Bieber | Nicki Minaj,spotify:artist:1uNFoZAHBGtllmzznpCI3s | spotify:artist:0hCNtLu0JehylgoiP8L4Gh,2012-01-01
+global,2026-08-13,4,2,2,2,24668748,MOVED_DOWN,70pVCVMGjmIWPbWXDwf11e,petal,Ariana Grande,spotify:artist:66CXWjxzNUsdJxJ2JdwvnR,2026-07-31
+global,2026-08-13,5,5,5,20,24503667,NO_CHANGE,0eAuGrXyGFYwur9ARUe7LJ,Earrings,Malcolm Todd,spotify:artist:7eKkW1zo5uzW8kUntiiBvz,2024-04-05
+global,2026-08-13,6,56,6,2,23537299,MOVED_UP,7bxaFZ1O3cHkgLKMsdC3xR,Loser,Tame Impala,spotify:artist:5INjqkS1o8h1imAzPqGZBb,2025-10-17
+global,2026-08-13,7,11,7,21,22393533,MOVED_UP,2009X8GyWTqyxIdzAEYW6N,The One That Got Away,Katy Perry,spotify:artist:6jJ0s89eD6GaHleKKya26X,2010-01-01
+global,2026-08-13,8,9,1,39,21838313,MOVED_UP,7yNf9YjeO5JXUE3JEBgnYc,Babydoll,Dominic Fike,spotify:artist:6USv9qhCn6zfxlBQIYJ9qs,2018-10-16
+global,2026-08-13,9,12,9,19,21814737,MOVED_UP,4qW3BbQAwZsrnu8a3ZRdyT,Self Aware,Temper City,spotify:artist:5mHUmlJWkcoOk1NbjfrXWz,2026-02-15
+global,2026-08-13,10,6,1,21,21392182,MOVED_DOWN,68lbSrXDORS51pmyjZv712,SWIM,BTS,spotify:artist:3Nrfpe0tUJi4K4DXYWgMUX,2026-03-20
+kr,2026-08-13,1,1,1,17,572250,NO_CHANGE,2fCwv2ppU5nTRTckomIGsd,REDRED,CORTIS,spotify:artist:1ebt9HnXdyYA6KgLXr1n4P,2026-04-20
+kr,2026-08-13,2,2,2,12,531111,NO_CHANGE,6uosenLUNFZtOIih5T0qfV,LOVE ATTACK,RESCENE,spotify:artist:5deOsjuFTKrNMJW3rKuL8S,2024-08-27
+kr,2026-08-13,3,10,3,253,486240,MOVED_UP,0RiRZpuVRbi7oqRdSMwhQY,Sunflower - Spider-Man: Into the Spider-Verse,Post Malone | Swae Lee,spotify:artist:246dkjvS1zLTtiykXe5h60 | spotify:artist:1zNqQNIdeOUZHb8zbZRFMX,2019-09-06
+kr,2026-08-13,4,5,2,11,413189,MOVED_UP,6vjt2smGK75oc9r2OGFfgp,LEMONADE,aespa,spotify:artist:6YVMFz59CuY7ngCxTxjpxE,2026-05-28
+kr,2026-08-13,5,4,3,5,408759,MOVED_DOWN,26GehcyfHwgzfS0ok9yDYk,Pretty Girl,RESCENE,spotify:artist:5deOsjuFTKrNMJW3rKuL8S,2026-07-08
+kr,2026-08-13,6,6,1,108,386209,NO_CHANGE,7tI8dRuH2Yc6RuoTjxo4dU,Who,Jimin,spotify:artist:1oSPZhvZMIrWW5I41kPkkY,2024-07-19
+kr,2026-08-13,7,3,3,3,366212,MOVED_DOWN,19UnXjpLshSLobPspdyxlD,Less than a Lover,JENNIE,spotify:artist:250b0Wlc5Vk0CoUsaCY84M,2026-07-24
+kr,2026-08-13,8,7,2,15,352287,MOVED_DOWN,1D5L58KLBbceOynTP4DQnY,It's Me,ILLIT,spotify:artist:36cgvBn0aadzOijnjjwqMN,2026-04-30
+kr,2026-08-13,9,12,9,10,341476,MOVED_UP,1pBUzZE9PoKLoPxo6QxsG6,Deja Vu,RESCENE,spotify:artist:5deOsjuFTKrNMJW3rKuL8S,2025-07-02
+kr,2026-08-13,10,8,4,8,337884,MOVED_DOWN,4vaC50FUEn6H8pPalM6jVA,Lemon Tang,Hearts2Hearts,spotify:artist:1ZLU77nRzQIaP23mVSYpCQ,2026-06-22
+ng,2026-08-13,1,1,1,2,3770110,NO_CHANGE,37BTNKEaW6aUvsKH3O2UUt,B4 B4 (with Mayorkun & FOLA),Davido | Mayorkun | FOLA,spotify:artist:0Y3agQaa6g2r0YmHPOO9rh | spotify:artist:3DNCUaKdMZcMVJIS7yTskd | spotify:artist:0FK1hXdXst70HD11n5J26z,2026-07-31
+ng,2026-08-13,2,2,2,2,2617794,NO_CHANGE,0xirG2M5QtFIzgkJCgpOnc,GTA,Seyi Vibez,spotify:artist:4zmZ8lVLzGc84S4v2B1rLx,2026-07-30
+ng,2026-08-13,3,-1,3,1,2083940,NEW_ENTRY,1qObCJRmQydvmwO6Z0BMbK,TEA,Rema,spotify:artist:46pWGuE3dSwY3bMMXGBvVS,2026-08-07
+ng,2026-08-13,4,7,1,15,1613261,MOVED_UP,7hiRlw64LXcHpGAVJ6eUzv,Gratitude,Asake,spotify:artist:3a1tBryiczPAZpgoZN9Rzg,2026-04-30
+ng,2026-08-13,5,4,4,7,1554709,MOVED_DOWN,6pxSzYqPAfjFAhzkw9cCCN,I Know Who I Be (with JAZZWRLD & GL_Ceejay),Davido | JAZZWRLD | GL_Ceejay,spotify:artist:0Y3agQaa6g2r0YmHPOO9rh | spotify:artist:3idyOn3lhSxgV2qdDQNfhz | spotify:artist:3KC80ll13daYYiCUGEoXSh,2026-07-31
+ng,2026-08-13,6,3,3,3,1541394,MOVED_DOWN,5Ca1fyuX04EKHCc8Cnb791,Eja Meja (feat. Asake),BNXN | Asake,spotify:artist:3zaDigUwjHvjOkSn0NDf9x | spotify:artist:3a1tBryiczPAZpgoZN9Rzg,2026-07-29
+ng,2026-08-13,7,5,5,2,1494183,MOVED_DOWN,3ozNRKWMwoVDoFSsamwJ5e,Already Falling,Davido,spotify:artist:0Y3agQaa6g2r0YmHPOO9rh,2026-07-31
+ng,2026-08-13,8,11,1,6,1247321,MOVED_UP,3AcgT1ZcF0e9YknCUD269u,SLICK,Victony,spotify:artist:1E5hfn5BduN2nnoZCJmUVG,2026-07-08
+ng,2026-08-13,9,17,3,11,1204184,MOVED_UP,7aCW8Q337ACIFUmziqKGQd,Elumelu,Young Jonn,spotify:artist:4JM1zsVj1pt38Q8mhv5teI,2026-05-29
+ng,2026-08-13,10,23,1,24,1202266,MOVED_UP,1heVYYJgIbEmeEQ8ye0YFX,Big Bum Bum,Kidd Carder | Mavo,spotify:artist:3XpBO9TZxfQtfKXg8guWYI | spotify:artist:1VBjib1ykqXxss9Tw5YuR9,2026-02-27
+us,2026-08-13,1,2,1,43,10139423,MOVED_UP,7scFxt9VhL4FJwuPSfRlfN,Choosin' Texas,Ella Langley,spotify:artist:6BRxQ8cD3eqnrVj6WKDok8,2026-04-10
+us,2026-08-13,2,4,2,32,7718475,MOVED_UP,0eAuGrXyGFYwur9ARUe7LJ,Earrings,Malcolm Todd,spotify:artist:7eKkW1zo5uzW8kUntiiBvz,2024-04-05
+us,2026-08-13,3,38,3,2,7365052,MOVED_UP,22NHkFYbgxB2Zirj29Gbp8,oh yeah?,Steve Lacy,spotify:artist:57vWImR43h4CaDao012Ofp,2026-07-17
+us,2026-08-13,4,35,4,4,6700908,MOVED_UP,7bxaFZ1O3cHkgLKMsdC3xR,Loser,Tame Impala,spotify:artist:5INjqkS1o8h1imAzPqGZBb,2025-10-17
+us,2026-08-13,5,1,1,2,6440438,MOVED_DOWN,70pVCVMGjmIWPbWXDwf11e,petal,Ariana Grande,spotify:artist:66CXWjxzNUsdJxJ2JdwvnR,2026-07-31
+us,2026-08-13,6,3,1,11,6407553,MOVED_DOWN,3iy2QuCtCzpWnR6tia39AB,hate that i made you love me,Ariana Grande,spotify:artist:66CXWjxzNUsdJxJ2JdwvnR,2026-07-31
+us,2026-08-13,7,10,1,9,6364607,MOVED_UP,49j6SvuvWfbEKZKzsHCdLJ,stupid song,Olivia Rodrigo,spotify:artist:1McMsnEElThX1knmY4oliG,2026-06-11
+us,2026-08-13,8,9,2,3,5896061,MOVED_UP,3xwMjQriBVW0OGEvNKo9c0,Been By Now,Morgan Wallen,spotify:artist:4oUHIQIBe0LHzYfvXNW4QM,2026-07-24
+us,2026-08-13,9,15,2,12,5723791,MOVED_UP,55pBIZO1cqoldeqpp5WR7H,the cure,Olivia Rodrigo,spotify:artist:1McMsnEElThX1knmY4oliG,2026-06-12
+us,2026-08-13,10,12,6,307,5559524,MOVED_UP,003vvx7Niy0yvhvHt4a68B,Mr. Brightside,The Killers,spotify:artist:0C0XlULifJtAgn6ZNCW2eu,
+br,2026-09-10,1,1,1,15,6576286,NO_CHANGE,2gbEvM5IwVIwJFpTVPUXV5,Cuida do Pet,Oldilla | Mc Iguinho Ct | MC Willian | Aaron Modesto | Mc Negão Original | DU'L | Dj Aladin GDB,spotify:artist:6sW5k31iA8sTy0i2goUKF9 | spotify:artist:3oAVbOfRvgOoCAEKnpohSo | spotify:artist:5eJi7nckPalxu8R7AAyfuO | spotify:artist:48yaM25WLHmQZXx5NN3DYH | spotify:artist:4LHTgACY32k94VDjenF0nP | spotify:artist:4bJqqUCbQmRxziUoxUz5mS | spotify:artist:1IVneWn4g15GupVFKwNdGJ,2026-05-29
+br,2026-09-10,2,4,2,5,5969597,MOVED_UP,0xXYRMvxCUBKWVptybXSjB,Postinho de Gasolina,João Gustavo e Murilo | Grelo,spotify:artist:6xerOqBLmelL3xZNZkVbGl | spotify:artist:1eIYP01ZLPKEExhcV6xFgt,2026-08-07
+br,2026-09-10,3,2,1,25,5677125,MOVED_DOWN,1wrA9K1P177mkPNt9BB2OZ,Peão Todo Tatuado,Jeninho | Mariana Fagundes,spotify:artist:6MV2UXdX8Pqy25rI7dl6os | spotify:artist:63yBOaK3N1kG2g1M5ZxBox,2026-03-06
+br,2026-09-10,4,3,3,6,5501222,MOVED_DOWN,5GAAx9l33gDaECUMPcEP7y,Ta Pedindo Toma,MC Leozinho ZS | MC Murilo MT | Mc DR | DJ JHOW BEATS | MC RN do Capão | Mc Pelourinho,spotify:artist:6VyttZwyEMGBl90oGdKCB8 | spotify:artist:0KelBuBLAY4mPbrEdNtzlP | spotify:artist:02RhvXTIhg46MyWF8yN6GG | spotify:artist:4CpxOMOqIfPQmEet9UnWhe | spotify:artist:0ktgQZv6VIj48TP9VupyFB | spotify:artist:7xjBn5rLzBR2MsY3SN5odx,2026-07-28
+br,2026-09-10,5,5,3,22,5495440,NO_CHANGE,27BcWN9G2MxGBXvC0tEKkN,Cadeira Cativa - Ao Vivo,Zé Neto & Cristiano,spotify:artist:487N2T9nIPEHrlTZLL3SQs,2026-09-03
+br,2026-09-10,6,6,1,51,5349550,NO_CHANGE,4V2rUOmaevK0C1bKAkeFf5,Eu Te Seguro - Ao Vivo,Panda | MJ Records,spotify:artist:5qIpstBGrGteJZg1xIvbiz | spotify:artist:0oAZhL6hFrM3YRr6QzjlOf,2025-10-23
+br,2026-09-10,7,8,7,5,4882117,MOVED_UP,1p2YiVHqQQB1ECpKiv9ZeN,Um Peão Desse,CountryBeat | Mari Fernandez,spotify:artist:5IREutgMnyQqRcc8r15gWk | spotify:artist:0BHm7qbh3ENxvXzkQAG7MP,2026-08-06
+br,2026-09-10,8,7,2,12,4840422,MOVED_DOWN,2zUC2BnjdVkB0OWvFQkKHa,Pau Pra Toda Obra,Mc Jacaré | MC Ryan SP | Mc IG | Mc Lele JP,spotify:artist:6qrqAYlS6lUj2BVXax7SZW | spotify:artist:75i9GaW2MJUgt4BkdUnuUY | spotify:artist:2q9wk5fkeU2C9CgCKdh4AN | spotify:artist:1mV9h1AwhRXSjBFcYpajgY,2026-06-19
+br,2026-09-10,9,9,9,3,4365968,NO_CHANGE,7DHAuCYRhuJVJPCwbFJA08,"Não é Pressa, é Pressão",Rincon | Ana Castela | DJ BOSS,spotify:artist:6bJJCcH6BM1tugUPZvGZE0 | spotify:artist:2CKOmarVWvWqkNWUatHCex | spotify:artist:3R0OFXlmcA8co1QeT0tm8n,2026-08-17
+br,2026-09-10,10,11,8,12,4299927,MOVED_UP,7az7NyQSqKGs3sXFlTCAr4,Só Com Ela - Ao Vivo,Murilo Huff | Matheus Fernandes,spotify:artist:3hq7WoPJsrRP0KMSLhUgRz | spotify:artist:37mqXU98U5GmH5ZDtlHM1c,2026-08-27
+global,2026-09-10,1,1,1,4,42390096,NO_CHANGE,3h5T5JypYU7huFiVYhv1dr,BbY WOW,KAROL G | Judeline | rusowsky,spotify:artist:790FomKkXshlbRYZFtlgla | spotify:artist:1H6X7yhnXZg73f9bssaj1Q | spotify:artist:1XEVu7gdRFfzEFqsPrancH,2026-08-07
+global,2026-09-10,2,3,1,24,22865811,MOVED_UP,0eAuGrXyGFYwur9ARUe7LJ,Earrings,Malcolm Todd,spotify:artist:7eKkW1zo5uzW8kUntiiBvz,2024-04-05
+global,2026-09-10,3,4,2,6,22019724,MOVED_UP,7bxaFZ1O3cHkgLKMsdC3xR,Loser,Tame Impala,spotify:artist:5INjqkS1o8h1imAzPqGZBb,2025-10-17
+global,2026-09-10,4,2,1,27,21655698,MOVED_DOWN,6QFCMUUq1T2Vf5sFUXcuQ7,Beauty And A Beat,Justin Bieber | Nicki Minaj,spotify:artist:1uNFoZAHBGtllmzznpCI3s | spotify:artist:0hCNtLu0JehylgoiP8L4Gh,2012-01-01
+global,2026-09-10,5,5,5,25,21470462,NO_CHANGE,2009X8GyWTqyxIdzAEYW6N,The One That Got Away,Katy Perry,spotify:artist:6jJ0s89eD6GaHleKKya26X,2010-01-01
+global,2026-09-10,6,8,2,16,19866081,MOVED_UP,55pBIZO1cqoldeqpp5WR7H,the cure,Olivia Rodrigo,spotify:artist:1McMsnEElThX1knmY4oliG,2026-06-12
+global,2026-09-10,7,6,1,16,19844054,MOVED_DOWN,0kosUz0jePvjiz4ctmR6wL,Dai Dai,Shakira | Burna Boy,spotify:artist:0EmeFodog0BfCgMzAIvKQp | spotify:artist:3wcj11K77LjEY1PkEazffa,2026-05-14
+global,2026-09-10,8,7,5,23,19799737,MOVED_DOWN,4qW3BbQAwZsrnu8a3ZRdyT,Self Aware,Temper City,spotify:artist:5mHUmlJWkcoOk1NbjfrXWz,2026-02-15
+global,2026-09-10,9,29,9,6,19441460,MOVED_UP,6U9VpmP3dEinuezxCJ2Zg9,Ain't In LA,ADÉLA,spotify:artist:2qanRMyA5bNuTvz1dK45OP,2026-09-04
+global,2026-09-10,10,9,1,15,19383578,MOVED_DOWN,3iy2QuCtCzpWnR6tia39AB,hate that i made you love me,Ariana Grande,spotify:artist:66CXWjxzNUsdJxJ2JdwvnR,2026-07-31
+kr,2026-09-10,1,22,1,2,510581,MOVED_UP,776vLcNy6mHNmPisdejR0I,Nostalgia,BIG Naughty,spotify:artist:7cEaNXXTHx3LokbjUUyHal,2026-08-31
+kr,2026-09-10,2,1,1,21,508574,MOVED_DOWN,34YVCoqIm08nbsxFSPL0Uh,REDRED,CORTIS,spotify:artist:1ebt9HnXdyYA6KgLXr1n4P,2026-08-23
+kr,2026-09-10,3,2,2,16,475600,MOVED_DOWN,6uosenLUNFZtOIih5T0qfV,LOVE ATTACK,RESCENE,spotify:artist:5deOsjuFTKrNMJW3rKuL8S,2024-08-27
+kr,2026-09-10,4,7,1,165,472791,MOVED_UP,2HRgqmZQC0MC7GeNuDIXHN,Seven (feat. Latto) (Explicit Ver.),Jung Kook | Latto,spotify:artist:6HaGTQPmzraVmaVxvz6EUc | spotify:artist:3MdXrJWsbVzdn6fe5JYkSQ,2023-11-03
+kr,2026-09-10,5,6,1,112,407650,MOVED_UP,7tI8dRuH2Yc6RuoTjxo4dU,Who,Jimin,spotify:artist:1oSPZhvZMIrWW5I41kPkkY,2024-07-19
+kr,2026-09-10,6,4,3,5,371788,MOVED_DOWN,0USn5f2VZGbHjHkbjcijzU,Pop Off Pop Off,KiiiKiii,spotify:artist:63sat2XSMKdwKfqspmYQKP,2026-08-10
+kr,2026-09-10,7,8,3,9,369137,MOVED_UP,26GehcyfHwgzfS0ok9yDYk,Pretty Girl,RESCENE,spotify:artist:5deOsjuFTKrNMJW3rKuL8S,2026-07-08
+kr,2026-09-10,8,5,3,257,366774,MOVED_DOWN,0RiRZpuVRbi7oqRdSMwhQY,Sunflower - Spider-Man: Into the Spider-Verse,Post Malone | Swae Lee,spotify:artist:246dkjvS1zLTtiykXe5h60 | spotify:artist:1zNqQNIdeOUZHb8zbZRFMX,2019-09-06
+kr,2026-09-10,9,9,2,15,361134,NO_CHANGE,6vjt2smGK75oc9r2OGFfgp,LEMONADE,aespa,spotify:artist:6YVMFz59CuY7ngCxTxjpxE,2026-05-28
+kr,2026-09-10,10,10,8,11,346694,NO_CHANGE,55UDXtbNJBAdTdUdbRu8T3,BAD,ATEEZ,spotify:artist:68KmkJeZGfwe1OUaivBa2L,2026-06-26
+ng,2026-09-10,1,1,1,6,1920975,NO_CHANGE,37BTNKEaW6aUvsKH3O2UUt,B4 B4 (with Mayorkun & FOLA),Davido | Mayorkun | FOLA,spotify:artist:0Y3agQaa6g2r0YmHPOO9rh | spotify:artist:3DNCUaKdMZcMVJIS7yTskd | spotify:artist:0FK1hXdXst70HD11n5J26z,2026-07-31
+ng,2026-09-10,2,3,1,19,1605375,MOVED_UP,7hiRlw64LXcHpGAVJ6eUzv,Gratitude,Asake,spotify:artist:3a1tBryiczPAZpgoZN9Rzg,2026-04-30
+ng,2026-09-10,3,4,3,2,1408751,MOVED_UP,7LzipcGtpXs2oSu9D86Uf0,BIG PERFORMER,Blaqbonez,spotify:artist:12kjvw4e3gLp6qVHO65n7W,2026-08-28
+ng,2026-09-10,4,5,2,6,1295369,MOVED_UP,0xirG2M5QtFIzgkJCgpOnc,GTA,Seyi Vibez,spotify:artist:4zmZ8lVLzGc84S4v2B1rLx,2026-07-30
+ng,2026-09-10,5,2,2,2,1284284,MOVED_DOWN,2lhdZrEfgsTjxqjCRXSer0,Back 2 U,Seyi Vibez,spotify:artist:4zmZ8lVLzGc84S4v2B1rLx,2026-08-27
+ng,2026-09-10,6,-1,6,1,1228057,NEW_ENTRY,3qKwutcj9ep5gx54kUGZbj,Find My Babe,Mavo,spotify:artist:1VBjib1ykqXxss9Tw5YuR9,2026-09-04
+ng,2026-09-10,7,6,6,4,1156358,MOVED_DOWN,547Gs3aRtCBJFW7SdPD33x,Tap Am,Famous Pluto,spotify:artist:2hg21aqtw66FhKSo3Uzbne,2026-08-14
+ng,2026-09-10,8,10,1,19,1138255,MOVED_UP,5u4rozuOBse9MgrAzGspQy,Forgiveness,Asake,spotify:artist:3a1tBryiczPAZpgoZN9Rzg,2026-04-30
+ng,2026-09-10,9,7,1,16,1116550,MOVED_DOWN,6JVQBlA628faJmvQbeyBHT,Chanel (feat. Asake),Blaqbonez | Asake,spotify:artist:12kjvw4e3gLp6qVHO65n7W | spotify:artist:3a1tBryiczPAZpgoZN9Rzg,2026-05-21
+ng,2026-09-10,10,12,3,19,1046317,MOVED_UP,36PS8XCemqmPvigIL8S40B,MCBH,Asake,spotify:artist:3a1tBryiczPAZpgoZN9Rzg,2026-04-30
+us,2026-09-10,1,1,1,47,9668270,NO_CHANGE,7scFxt9VhL4FJwuPSfRlfN,Choosin' Texas,Ella Langley,spotify:artist:6BRxQ8cD3eqnrVj6WKDok8,2026-04-10
+us,2026-09-10,2,4,2,4,7095293,MOVED_UP,3h5T5JypYU7huFiVYhv1dr,BbY WOW,KAROL G | Judeline | rusowsky,spotify:artist:790FomKkXshlbRYZFtlgla | spotify:artist:1H6X7yhnXZg73f9bssaj1Q | spotify:artist:1XEVu7gdRFfzEFqsPrancH,2026-08-07
+us,2026-09-10,3,2,2,36,7093886,MOVED_DOWN,0eAuGrXyGFYwur9ARUe7LJ,Earrings,Malcolm Todd,spotify:artist:7eKkW1zo5uzW8kUntiiBvz,2024-04-05
+us,2026-09-10,4,3,1,13,5888759,MOVED_DOWN,49j6SvuvWfbEKZKzsHCdLJ,stupid song,Olivia Rodrigo,spotify:artist:1McMsnEElThX1knmY4oliG,2026-06-11
+us,2026-09-10,5,5,2,16,5457902,NO_CHANGE,55pBIZO1cqoldeqpp5WR7H,the cure,Olivia Rodrigo,spotify:artist:1McMsnEElThX1knmY4oliG,2026-06-12
+us,2026-09-10,6,6,3,8,5400903,NO_CHANGE,7bxaFZ1O3cHkgLKMsdC3xR,Loser,Tame Impala,spotify:artist:5INjqkS1o8h1imAzPqGZBb,2025-10-17
+us,2026-09-10,7,7,2,6,5360404,NO_CHANGE,22NHkFYbgxB2Zirj29Gbp8,oh yeah?,Steve Lacy,spotify:artist:57vWImR43h4CaDao012Ofp,2026-07-17
+us,2026-09-10,8,9,6,311,5212188,MOVED_UP,003vvx7Niy0yvhvHt4a68B,Mr. Brightside,The Killers,spotify:artist:0C0XlULifJtAgn6ZNCW2eu,
+us,2026-09-10,9,10,3,30,5043221,MOVED_UP,13HD3tYTiz8oSRxWzXEq7g,Be Her,Ella Langley,spotify:artist:6BRxQ8cD3eqnrVj6WKDok8,2026-04-10
+us,2026-09-10,10,8,6,21,4838160,MOVED_DOWN,2lpygKqzPFtItQ4ss3cgfb,Cinderella (feat. Ty Dolla $ign),Mac Miller | Ty Dolla $ign,spotify:artist:4LLpKhyESsyAXpc4laK94U | spotify:artist:7c0XG5cIJTrrAgEC3ULPiq,2016-09-16
+br,2026-10-08,1,1,1,9,9598401,NO_CHANGE,4RuRAwMmuBxw4QsKeFVhxh,Postinho de Gasolina,João Gustavo e Murilo | Grelo,spotify:artist:6xerOqBLmelL3xZNZkVbGl | spotify:artist:1eIYP01ZLPKEExhcV6xFgt,2026-10-08
+br,2026-10-08,2,4,2,10,6299579,MOVED_UP,5GAAx9l33gDaECUMPcEP7y,Ta Pedindo Toma,MC Leozinho ZS | MC Murilo MT | Mc DR | DJ JHOW BEATS | MC RN do Capão | Mc Pelourinho,spotify:artist:6VyttZwyEMGBl90oGdKCB8 | spotify:artist:0KelBuBLAY4mPbrEdNtzlP | spotify:artist:02RhvXTIhg46MyWF8yN6GG | spotify:artist:4CpxOMOqIfPQmEet9UnWhe | spotify:artist:0ktgQZv6VIj48TP9VupyFB | spotify:artist:7xjBn5rLzBR2MsY3SN5odx,2026-07-28
+br,2026-10-08,3,2,1,26,5758093,MOVED_DOWN,27BcWN9G2MxGBXvC0tEKkN,Cadeira Cativa - Ao Vivo,Zé Neto & Cristiano,spotify:artist:487N2T9nIPEHrlTZLL3SQs,2026-09-03
+br,2026-10-08,4,18,4,7,5750573,MOVED_UP,3rRihXlOCLUlkQTzglpwCi,Flash - Ao Vivo,Hugo & Guilherme,spotify:artist:1LIuN7ov1IBQDdLsU83ojl,2026-08-20
+br,2026-10-08,5,3,1,19,5454069,MOVED_DOWN,2gbEvM5IwVIwJFpTVPUXV5,Cuida do Pet,Oldilla | Mc Iguinho Ct | MC Willian | Aaron Modesto | Mc Negão Original | DU'L | Dj Aladin GDB,spotify:artist:6sW5k31iA8sTy0i2goUKF9 | spotify:artist:3oAVbOfRvgOoCAEKnpohSo | spotify:artist:5eJi7nckPalxu8R7AAyfuO | spotify:artist:48yaM25WLHmQZXx5NN3DYH | spotify:artist:4LHTgACY32k94VDjenF0nP | spotify:artist:4bJqqUCbQmRxziUoxUz5mS | spotify:artist:1IVneWn4g15GupVFKwNdGJ,2026-05-29
+br,2026-10-08,6,7,6,9,4998047,MOVED_UP,1p2YiVHqQQB1ECpKiv9ZeN,Um Peão Desse,CountryBeat | Mari Fernandez,spotify:artist:5IREutgMnyQqRcc8r15gWk | spotify:artist:0BHm7qbh3ENxvXzkQAG7MP,2026-08-06
+br,2026-10-08,7,5,1,55,4896453,MOVED_DOWN,4V2rUOmaevK0C1bKAkeFf5,Eu Te Seguro - Ao Vivo,Panda | MJ Records,spotify:artist:5qIpstBGrGteJZg1xIvbiz | spotify:artist:0oAZhL6hFrM3YRr6QzjlOf,2025-10-23
+br,2026-10-08,8,6,1,29,4888985,MOVED_DOWN,1wrA9K1P177mkPNt9BB2OZ,Peão Todo Tatuado,Jeninho | Mariana Fagundes,spotify:artist:6MV2UXdX8Pqy25rI7dl6os | spotify:artist:63yBOaK3N1kG2g1M5ZxBox,2026-03-06
+br,2026-10-08,9,9,9,15,4537124,NO_CHANGE,1aAF2xWL9xuD6X3JjiljnR,EXAGERADO,MC Jvila | MC Meno K | Mc Rodrigo do CN | DJ Glenner,spotify:artist:2f8xoxornfSw6ePzgyM9NO | spotify:artist:1CbQrKvCpEnekM3QMGJtXK | spotify:artist:54bV1pHNm5h5EcEgMis1RC | spotify:artist:6XX6KGpomRDPmGGm7bofCK,2026-09-01
+br,2026-10-08,10,8,2,16,4284813,MOVED_DOWN,2zUC2BnjdVkB0OWvFQkKHa,Pau Pra Toda Obra,Mc Jacaré | MC Ryan SP | Mc IG | Mc Lele JP,spotify:artist:6qrqAYlS6lUj2BVXax7SZW | spotify:artist:75i9GaW2MJUgt4BkdUnuUY | spotify:artist:2q9wk5fkeU2C9CgCKdh4AN | spotify:artist:1mV9h1AwhRXSjBFcYpajgY,2026-06-19
+global,2026-10-08,1,2,1,8,36242997,MOVED_UP,3h5T5JypYU7huFiVYhv1dr,BbY WOW,KAROL G | Judeline | rusowsky,spotify:artist:790FomKkXshlbRYZFtlgla | spotify:artist:1H6X7yhnXZg73f9bssaj1Q | spotify:artist:1XEVu7gdRFfzEFqsPrancH,2026-08-07
+global,2026-10-08,2,3,2,5,27854457,MOVED_UP,70cHKK8bHAfJrOGVnfRG9J,Nicole Kidman,ADÉLA,spotify:artist:2qanRMyA5bNuTvz1dK45OP,2026-09-04
+global,2026-10-08,3,1,1,2,26361784,MOVED_DOWN,11hcBLPtbMp4aQI6zGQLub,Patient Zero,Taylor Swift,spotify:artist:06HL4z0CvFAxyc27GXpf02,2026-09-25
+global,2026-10-08,4,6,3,10,24135566,MOVED_UP,6U9VpmP3dEinuezxCJ2Zg9,Ain't In LA,ADÉLA,spotify:artist:2qanRMyA5bNuTvz1dK45OP,2026-09-04
+global,2026-10-08,5,9,2,20,23246364,MOVED_UP,55pBIZO1cqoldeqpp5WR7H,the cure,Olivia Rodrigo,spotify:artist:1McMsnEElThX1knmY4oliG,2026-06-12
+global,2026-10-08,6,8,1,28,21773973,MOVED_UP,0eAuGrXyGFYwur9ARUe7LJ,Earrings,Malcolm Todd,spotify:artist:7eKkW1zo5uzW8kUntiiBvz,2024-04-05
+global,2026-10-08,7,11,4,29,19462181,MOVED_UP,2009X8GyWTqyxIdzAEYW6N,The One That Got Away,Katy Perry,spotify:artist:6jJ0s89eD6GaHleKKya26X,2010-01-01
+global,2026-10-08,8,10,1,31,19251380,MOVED_UP,6QFCMUUq1T2Vf5sFUXcuQ7,Beauty And A Beat,Justin Bieber | Nicki Minaj,spotify:artist:1uNFoZAHBGtllmzznpCI3s | spotify:artist:0hCNtLu0JehylgoiP8L4Gh,2012-01-01
+global,2026-10-08,9,14,1,17,19138808,MOVED_UP,49j6SvuvWfbEKZKzsHCdLJ,stupid song,Olivia Rodrigo,spotify:artist:1McMsnEElThX1knmY4oliG,2026-06-11
+global,2026-10-08,10,12,5,27,18962905,MOVED_UP,4qW3BbQAwZsrnu8a3ZRdyT,Self Aware,Temper City,spotify:artist:5mHUmlJWkcoOk1NbjfrXWz,2026-02-15
+kr,2026-10-08,1,1,1,20,485238,NO_CHANGE,6uosenLUNFZtOIih5T0qfV,LOVE ATTACK,RESCENE,spotify:artist:5deOsjuFTKrNMJW3rKuL8S,2024-08-27
+kr,2026-10-08,2,2,2,4,461980,NO_CHANGE,6BAnU4WVN9ArEfSi01JwhQ,I’m gonna TOESA (feat. Kian84),SOYEON | Kian84,spotify:artist:6Xg22wJOAcnvPUfk5WvODH | spotify:artist:6k7QlVYJwMX0zFpjV467B0,2026-09-07
+kr,2026-10-08,3,3,1,25,428364,NO_CHANGE,34YVCoqIm08nbsxFSPL0Uh,REDRED,CORTIS,spotify:artist:1ebt9HnXdyYA6KgLXr1n4P,2026-08-23
+kr,2026-10-08,4,4,1,116,374294,NO_CHANGE,7tI8dRuH2Yc6RuoTjxo4dU,Who,Jimin,spotify:artist:1oSPZhvZMIrWW5I41kPkkY,2024-07-19
+kr,2026-10-08,5,5,5,18,369253,NO_CHANGE,1pBUzZE9PoKLoPxo6QxsG6,Deja Vu,RESCENE,spotify:artist:5deOsjuFTKrNMJW3rKuL8S,2025-07-02
+kr,2026-10-08,6,6,1,169,356877,NO_CHANGE,2HRgqmZQC0MC7GeNuDIXHN,Seven (feat. Latto) (Explicit Ver.),Jung Kook | Latto,spotify:artist:6HaGTQPmzraVmaVxvz6EUc | spotify:artist:3MdXrJWsbVzdn6fe5JYkSQ,2023-11-03
+kr,2026-10-08,7,8,3,13,348709,MOVED_UP,26GehcyfHwgzfS0ok9yDYk,Pretty Girl,RESCENE,spotify:artist:5deOsjuFTKrNMJW3rKuL8S,2026-07-08
+kr,2026-10-08,8,7,6,73,342947,MOVED_DOWN,3tbHqU6PKS2bIGWx9cn082,Forever Has Always Been,Redoor,spotify:artist:5xhi1KB7WkPiTYb5Fm3YvS,2021-01-09
+kr,2026-10-08,9,9,8,15,332818,NO_CHANGE,55UDXtbNJBAdTdUdbRu8T3,BAD,ATEEZ,spotify:artist:68KmkJeZGfwe1OUaivBa2L,2026-06-26
+kr,2026-10-08,10,57,10,2,331995,MOVED_UP,1hXVB56zx5oM7KUJsFRTxy,CRASH,ALLDAY PROJECT,spotify:artist:4gEMn0YPOdotLOygnk0Ng2,2026-09-28
+ng,2026-10-08,1,-1,1,1,2230051,NEW_ENTRY,6MFuUHqRLqMoZ1cQf3s6bY,IKEBE 3000,Blaqbonez | Asake,spotify:artist:12kjvw4e3gLp6qVHO65n7W | spotify:artist:3a1tBryiczPAZpgoZN9Rzg,2026-10-02
+ng,2026-10-08,2,4,2,6,1842869,MOVED_UP,29lRRXMfpgZCVKib8gFLEU,Back 2 U,Seyi Vibez,spotify:artist:4zmZ8lVLzGc84S4v2B1rLx,2026-09-17
+ng,2026-10-08,3,1,1,3,1739034,MOVED_DOWN,4W5qTpkD66vjHkQjpuNkym,Ilome,Seyi Vibez,spotify:artist:4zmZ8lVLzGc84S4v2B1rLx,2026-09-17
+ng,2026-10-08,4,2,1,4,1724352,MOVED_DOWN,2aLQ89nVUJgLjn3tlmjaxN,Oh No,Rema,spotify:artist:46pWGuE3dSwY3bMMXGBvVS,2026-09-11
+ng,2026-10-08,5,8,5,4,1598400,MOVED_UP,5ljTDsyyDKI2xbJOqwOdVU,Online,BNXN,spotify:artist:3zaDigUwjHvjOkSn0NDf9x,2026-09-16
+ng,2026-10-08,6,5,2,10,1544165,MOVED_DOWN,188ZcI2wLxV91ppTH0dkNk,GTA,Seyi Vibez,spotify:artist:4zmZ8lVLzGc84S4v2B1rLx,2026-09-17
+ng,2026-10-08,7,113,7,2,1478432,MOVED_UP,6d4YQtaZ7M4WwoYiTC2U06,If You Like,BNXN,spotify:artist:3zaDigUwjHvjOkSn0NDf9x,2026-09-30
+ng,2026-10-08,8,3,1,3,1427590,MOVED_DOWN,0teaTiPHAcaGMqyv6cwu6t,Volume,Seyi Vibez,spotify:artist:4zmZ8lVLzGc84S4v2B1rLx,2026-09-17
+ng,2026-10-08,9,82,9,2,1427486,MOVED_UP,1pLS5FERQjEXlHho6THq1d,16,BNXN,spotify:artist:3zaDigUwjHvjOkSn0NDf9x,2026-09-30
+ng,2026-10-08,10,6,1,10,1393587,MOVED_DOWN,37BTNKEaW6aUvsKH3O2UUt,B4 B4 (with Mayorkun & FOLA),Davido | Mayorkun | FOLA,spotify:artist:0Y3agQaa6g2r0YmHPOO9rh | spotify:artist:3DNCUaKdMZcMVJIS7yTskd | spotify:artist:0FK1hXdXst70HD11n5J26z,2026-07-31
+us,2026-10-08,1,1,1,2,8579862,NO_CHANGE,11hcBLPtbMp4aQI6zGQLub,Patient Zero,Taylor Swift,spotify:artist:06HL4z0CvFAxyc27GXpf02,2026-09-25
+us,2026-10-08,2,6,2,5,8152895,MOVED_UP,70cHKK8bHAfJrOGVnfRG9J,Nicole Kidman,ADÉLA,spotify:artist:2qanRMyA5bNuTvz1dK45OP,2026-09-04
+us,2026-10-08,3,5,1,51,8001246,MOVED_UP,7scFxt9VhL4FJwuPSfRlfN,Choosin' Texas,Ella Langley,spotify:artist:6BRxQ8cD3eqnrVj6WKDok8,2026-04-10
+us,2026-10-08,4,8,2,40,6390953,MOVED_UP,0eAuGrXyGFYwur9ARUe7LJ,Earrings,Malcolm Todd,spotify:artist:7eKkW1zo5uzW8kUntiiBvz,2024-04-05
+us,2026-10-08,5,7,2,8,6363506,MOVED_UP,3h5T5JypYU7huFiVYhv1dr,BbY WOW,KAROL G | Judeline | rusowsky,spotify:artist:790FomKkXshlbRYZFtlgla | spotify:artist:1H6X7yhnXZg73f9bssaj1Q | spotify:artist:1XEVu7gdRFfzEFqsPrancH,2026-08-07
+us,2026-10-08,6,9,1,17,6334552,MOVED_UP,49j6SvuvWfbEKZKzsHCdLJ,stupid song,Olivia Rodrigo,spotify:artist:1McMsnEElThX1knmY4oliG,2026-06-11
+us,2026-10-08,7,10,2,20,6103871,MOVED_UP,55pBIZO1cqoldeqpp5WR7H,the cure,Olivia Rodrigo,spotify:artist:1McMsnEElThX1knmY4oliG,2026-06-12
+us,2026-10-08,8,-1,8,1,5794858,NEW_ENTRY,4IAWZw00ZI9DLKDjesx86u,Solar Eclipse (feat. Don Toliver),Drake | Don Toliver,spotify:artist:3TVXtAsR1Inumwj472S9r4 | spotify:artist:4Gso3d4CscCijv0lmajZWs,2026-10-02
+us,2026-10-08,9,-1,9,1,5793520,NEW_ENTRY,5KTcGJKm4HgLhLt8Tc7EQ5,Draw You Out - From The Hunger Games: Sunrise on the Reaping - The Album,Noah Kahan | The Hunger Games,spotify:artist:2RQXRUsr4IW1f3mKyKsy4B | spotify:artist:6UdECsev3yuXe2rfLrdDiF,2026-10-02
+us,2026-10-08,10,11,5,315,5135497,MOVED_UP,003vvx7Niy0yvhvHt4a68B,Mr. Brightside,The Killers,spotify:artist:0C0XlULifJtAgn6ZNCW2eu,

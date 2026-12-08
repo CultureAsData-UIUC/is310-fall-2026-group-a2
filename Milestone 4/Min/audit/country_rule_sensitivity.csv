@@ -1,0 +1,501 @@
+validation_id,title,algorithm_country,coded_country,strict_match,source_rule_match,equivalence_changes_result
+1,Si Te Vas,ar,ar,1,1,0
+2,QUICKIE,cl,cl,1,1,0
+3,Amor de Vago,ar,ar,1,1,0
+4,Khé?,us,pr,0,1,1
+5,Fantasias (Remix),us,pr,0,1,1
+6,Piloto,ar,ar,1,1,0
+7,Loco,co,co,1,1,0
+8,"Daddy Yankee: Bzrp Music Sessions, Vol. 0/66",es,ar,0,0,0
+9,Muñecas,ar,ar,1,1,0
+10,Tu Turrito,ar,ar,1,1,0
+11,Bounce,ar,ar,1,1,0
+12,Donde Hubo Fuego Cenizas Quedan,us,pr,0,1,1
+13,Сигма Бой,ru,ru,1,1,0
+14,L'Amour Toujours,it,it,1,1,0
+15,Calm Down,ng,ng,1,1,0
+16,25 Mann,de,de,1,1,0
+17,Cordula Grün,ca,at,0,0,0
+18,Pa Mu,de,de,1,1,0
+19,Senza te (Ohne dich) (feat. Pietro Lombardi),de,de,1,1,0
+20,OHNE DI (DJ Habe&Dere Remix),at,de,0,0,0
+21,Diss,xk,xk,1,1,0
+22,Divljam,ba,ba,1,1,0
+23,Lalala,ba,ba,1,1,0
+24,RAVE,ee,dz,0,0,0
+25,Losing My Religion,us,us,1,1,0
+26,Ladz in the Hood,au,au,1,1,0
+27,Big Energy,us,us,1,1,0
+28,Life's Too Short,kr,kr,1,1,0
+29,"Take Me Home, Country Roads",us,us,1,1,0
+30,Stargazing,ie,gb,0,0,0
+31,WORTH NOTHING,cz,pl,0,0,0
+32,Beautiful Girls,us,us,1,1,0
+33,Wait a Minute! (Karaoke),au,?,,,
+34,Time,us,us,1,1,0
+35,Last Christmas,gb,gb,1,1,0
+36,Aayi Nai,in,in,1,1,0
+37,DÁKITI,us,pr,0,1,1
+38,Bladi,fr,fr,1,1,0
+39,Mon poto,fr,fr,1,1,0
+40,Instagram,nl,be,0,0,0
+41,Paro,fr,fr,1,1,0
+42,Luna (feat. Soolking),fr,fr,1,1,0
+43,Photograph,gb,gb,1,1,0
+44,L'odeur du charbon (feat. Maes),fr,fr,1,1,0
+45,Dolce Camara,fr,fr,1,1,0
+46,A l'Ammoniaque,fr,fr,1,1,0
+47,Papers (feat. Ninho),fr,fr,1,1,0
+48,Diskoteka,de,xk,0,0,0
+49,Esquema Preferido (Ao Vivo),br,br,1,1,0
+50,QUER MAIS?,br,br,1,1,0
+51,Todavia Me Alegrarei (Ao Vivo),br,br,1,1,0
+52,É Tudo Sobre Você / Ser Mudado (Ao Vivo),br,br,1,1,0
+53,"Eu Pulo, Eu Passo",br,br,1,1,0
+54,Meu Jeito de Amar,br,br,1,1,0
+55,Esqueça-Me Se For Capaz,br,br,1,1,0
+56,The Family Madrigal,pe,us,0,0,0
+57,Romance Desapegado,br,br,1,1,0
+58,Búfalo do Marajó,br,br,1,1,0
+59,Mega Sena (Ao Vivo) (feat. Marília Tavares),br,br,1,1,0
+60,Só Quem Tem Raiz,br,br,1,1,0
+61,Something Just Like This,us,us,1,1,0
+62,Love Like This,us,in,0,0,0
+63,Search & Rescue,ca,ca,1,1,0
+64,34+35,us,us,1,1,0
+65,What I've Done,us,us,1,1,0
+66,Chop Suey!,us,us,1,1,0
+67,GANADARA (feat. IU),us,kr,0,0,0
+68,Shallow,us,us,1,1,0
+69,Good to Be Bad,us,us,1,1,0
+70,Montaguem Xonada,ru,?,,,
+71,Psycho (feat. Ty Dolla $ign),us,us,1,1,0
+72,Clockin,ca,?,,,
+73,Watermelon Sugar,gb,gb,1,1,0
+74,Lose Control (Live),us,us,1,1,0
+75,Dernière danse,fr,fr,1,1,0
+76,Pa Ty,xk,xk,1,1,0
+77,Sweet Dreams (Are Made Of This),gb,gb,1,1,0
+78,Mwaki,lu,br,0,0,0
+79,Mezi Pres,ch,al,0,0,0
+80,North wind calls,at,?,,,
+81,Pritem Zemer,ch,?,,,
+82,You Are the Reason,gb,gb,1,1,0
+83,Lose Yourself,us,us,1,1,0
+84,bauch beine po,de,de,1,1,0
+85,MI EX TENÍA RAZÓN,co,co,1,1,0
+86,Cómo Mirarte,co,co,1,1,0
+87,Un Poco Loco,mx,mx,1,1,0
+88,Roll Royce,cl,cl,1,1,0
+89,Rankiao,cl,cl,1,1,0
+90,PONTE LOKITA,cl,cl,1,1,0
+91,LA NOCHE DE ANOCHE,us,pr,0,1,1
+92,BESO,es,es,1,1,0
+93,Niño,ar,ar,1,1,0
+94,Tu Boca Me Provoca,cl,cl,1,1,0
+95,No Me Salga Con Esa,cl,cl,1,1,0
+96,Al mal tiempo buena cara,cl,cl,1,1,0
+97,La MVP,us,pr,0,1,1
+98,Mujercita Buena,co,co,1,1,0
+99,Virgen,ve,ve,1,1,0
+100,Labios Mordidos,us,us,1,1,0
+101,Te Lo Agradezco,us,pr,0,1,1
+102,Bandido,jp,pr,0,0,0
+103,Dos Problemas,co,co,1,1,0
+104,22,ar,ar,1,1,0
+105,Te Lloré Un Río,mx,mx,1,1,0
+106,Idilio,us,us,1,1,0
+107,Nunca Fui Dueño,co,co,1,1,0
+108,Ven Y Dime,co,co,1,1,0
+109,Happy Nation,se,se,1,1,0
+110,Taste (feat. Offset),us,us,1,1,0
+111,Rozdělený světy,cz,cz,1,1,0
+112,In Your Eyes,ca,ca,1,1,0
+113,Dvě láhve vína (Lajlalalaj),cz,cz,1,1,0
+114,Underneath the Tree,us,us,1,1,0
+115,Not Ok,no,no,1,1,0
+116,Směj se teď,cz,cz,1,1,0
+117,Režim nerušit,cz,cz,1,1,0
+118,DON'T YOU WORRY,us,us,1,1,0
+119,I Got Love (feat. Rem Digga),ru,ru,1,1,0
+120,Měla bys vědět (Vánoční),cz,cz,1,1,0
+121,5 Songs in einer Nacht,ua,de,0,0,0
+122,Earth,us,us,1,1,0
+123,YAMA,be,be,1,1,0
+124,Rare,us,us,1,1,0
+125,Savage,us,us,1,1,0
+126,BAD,kr,kr,1,1,0
+127,ringtone,us,us,1,1,0
+128,Bleiben Wir,de,de,1,1,0
+129,NENENE,de,de,1,1,0
+130,Albe,de,de,1,1,0
+131,Godzilla (feat. Juice WRLD),us,us,1,1,0
+132,Africa,us,us,1,1,0
+133,Merry Christmas Everyone,gb,gb,1,1,0
+134,Rush,bj,ng,0,0,0
+135,Når Mænd Græder,dk,dk,1,1,0
+136,BIRDS OF A FEATHER,us,us,1,1,0
+137,ROXANNE,us,us,1,1,0
+138,MATADORA,ru,?,,,
+139,Raindance,gb,gb,1,1,0
+140,Breakin' Dishes,bb,us,0,0,0
+141,Headlights (feat. KIDDO),br,br,1,1,0
+142,What's Up?,us,us,1,1,0
+143,TATI (feat. DJ SpinKing),us,us,1,1,0
+144,Dronning Af Månen,dk,dk,1,1,0
+145,ты такая сладкая,ee,ru,0,0,0
+146,Феникс,ru,ru,1,1,0
+147,Girls Like You (feat. Cardi B),us,us,1,1,0
+148,Blinding Lights,ca,ca,1,1,0
+149,Босая,ru,ru,1,1,0
+150,Espresso,us,us,1,1,0
+151,100 roosi (feat. triibupasta),ee,ee,1,1,0
+152,Ma kuulsin seda läbi viinamarjaväädi,ee,ee,1,1,0
+153,Я буду ебать (feat. IHI),ee,kz,0,0,0
+154,Мальборо,ru,ru,1,1,0
+155,Patience,us,us,1,1,0
+156,paaristõuked,ee,ee,1,1,0
+157,Me Llaman Loco,es,es,1,1,0
+158,Flow 2000 (Remix),es,es,1,1,0
+159,Jamaican (Bam Bam),fr,fr,1,1,0
+160,Me equivocaría otra vez,es,es,1,1,0
+161,"Neutro Shorty: Bzrp Music Sessions, Vol. 21/66",ar,ar,1,1,0
+162,El Beneficio De La Duda,mx,mx,1,1,0
+163,Neverita,us,pr,0,1,1
+164,En Privado,us,us,1,1,0
+165,SIN MIRAR LAS SEÑALES,es,es,1,1,0
+166,Diablita (Remix) (feat. Chus Santana),es,es,1,1,0
+167,LUNA,co,co,1,1,0
+168,FUE,es,es,1,1,0
+169,Tulkoon Joulu,fi,fi,1,1,0
+170,Magnetic,kr,kr,1,1,0
+171,House of Memories,us,us,1,1,0
+172,ZITTI E BUONI,it,it,1,1,0
+173,Neiti Kesäheinä,fi,fi,1,1,0
+174,Suomalaisen miehen kyyneleet,fi,fi,1,1,0
+175,Billie Jean,us,us,1,1,0
+176,SICKO MODE (feat. Drake),us,us,1,1,0
+177,Kyyneleet sateessa,fi,fi,1,1,0
+178,Japanese Drip (feat. Cledos),fi,fi,1,1,0
+179,Osuma,fi,fi,1,1,0
+180,Mielenmaisemat,fi,fi,1,1,0
+181,Del Mar,us,pr,0,1,1
+182,MOLLY (Live),fr,fr,1,1,0
+183,CIEL,cd,fr,0,0,0
+184,Balance ton quoi,be,be,1,1,0
+185,Panini,us,us,1,1,0
+186,Mood,fr,fr,1,1,0
+187,Dans Nos Blocks (feat. Fresh laDouille),fr,fr,1,1,0
+188,Pervers narcissique,fr,fr,1,1,0
+189,Stigmates,fr,fr,1,1,0
+190,Comme toi,fr,fr,1,1,0
+191,Numb,us,us,1,1,0
+192,goosebumps (feat. Kendrick Lamar),us,us,1,1,0
+193,Riptide,au,au,1,1,0
+194,The Most Wonderful Time Of The Year,us,us,1,1,0
+195,Loading,gb,gb,1,1,0
+196,Rewrite The Stars,gb,gb,1,1,0
+197,my future,us,us,1,1,0
+198,FEVER DREAM,us,us,1,1,0
+199,Holy (feat. Chance The Rapper),ca,ca,1,1,0
+200,Under The Influence,us,us,1,1,0
+201,YUKON,ca,ca,1,1,0
+202,Waiting All Night (feat. Ella Eyre),gb,gb,1,1,0
+203,NUNCA MUDA? (Slowed),ru,?,,,
+204,Old Town Road (feat. Billy Ray Cyrus),us,us,1,1,0
+205,Love Me Not,us,us,1,1,0
+206,Bring Them Home,ie,il,0,0,0
+207,Pompeii,gb,gb,1,1,0
+208,Timeless,ca,ca,1,1,0
+209,MONEY,th,kr,0,0,0
+210,July,us,us,1,1,0
+211,Something About You,gb,gb,1,1,0
+212,Somebody (feat. Lil Tecca & A Boogie Wit da Hoodie),us,us,1,1,0
+213,no tears left to cry,us,us,1,1,0
+214,Tourner Dans Le Vide,fr,fr,1,1,0
+215,Like That,us,us,1,1,0
+216,Old Town Road (feat. Billy Ray Cyrus),us,us,1,1,0
+217,Rich Men North Of Richmond,us,us,1,1,0
+218,Þannig týnist tíminn,is,is,1,1,0
+219,Bam Bam (feat. Ed Sheeran),cu,us,0,0,0
+220,Stumblin' In,us,gb,0,0,0
+221,Bara Bada Bastu,fi,fi,1,1,0
+222,Tell It To My Heart (feat. Hozier),it,it,1,1,0
+223,It's Beginning to Look a Lot like Christmas,ca,ca,1,1,0
+224,Sunflower,us,us,1,1,0
+225,Cheri Cheri Lady,de,de,1,1,0
+226,All The Stars,us,us,1,1,0
+227,Love Me Now (feat. Zoe Wees),no,no,1,1,0
+228,Lucky Punch,pl,pl,1,1,0
+229,Vertigine,it,it,1,1,0
+230,Mastercard (feat. Lil Baby),it,it,1,1,0
+231,Polynesia,it,it,1,1,0
+232,X,us,pr,0,1,1
+233,Per Le Strade Una Canzone (feat. Luis Fonsi),it,it,1,1,0
+234,Me Dijeron,us,pr,0,1,1
+235,SUPREME (feat. thasup & Sfera Ebbasta),it,it,1,1,0
+236,SIMPLY THE BEST,us,us,1,1,0
+237,Mi Parli Piano,it,it,1,1,0
+238,STUPIDO,it,it,1,1,0
+239,Tutte le notti,it,it,1,1,0
+240,STAY,au,au,1,1,0
+241,不可幸力,jp,jp,1,1,0
+242,Blessed-Cursed,kr,kr,1,1,0
+243,IRIS OUT,jp,jp,1,1,0
+244,ピーターパン,jp,jp,1,1,0
+245,Wherever you are,jp,jp,1,1,0
+246,クリスマスソング,jp,jp,1,1,0
+247,366日,jp,jp,1,1,0
+248,初心LOVE（うぶらぶ）,jp,jp,1,1,0
+249,とくべチュ、して,jp,jp,1,1,0
+250,あいことば,jp,jp,1,1,0
+251,紅蓮華,jp,jp,1,1,0
+252,Spicy,kr,kr,1,1,0
+253,MEGATRON,tt,us,0,0,0
+254,Sikomi,tz,tz,1,1,0
+255,"Rieng Genje (feat. Boondocks, KRISTOFF, Ochungulo, KanSoul, Kartelo & DJ Snake)",ke,ke,1,1,0
+256,Closer,tz,tz,1,1,0
+257,Extra Pressure,ke,ke,1,1,0
+258,Mind your Business,tz,tz,1,1,0
+259,Naona Bado (feat. Amileena),ke,ke,1,1,0
+260,ANGUKA NAYO,ke,ke,1,1,0
+261,Ordinary,us,us,1,1,0
+262,Up,us,us,1,1,0
+263,Happy,tz,tz,1,1,0
+264,Taya,ke,ke,1,1,0
+265,샤워,kr,kr,1,1,0
+266,DOMESTIC,kr,kr,1,1,0
+267,Make A Wish (Birthday Song),kr,kr,1,1,0
+268,여름비,us,kr,0,0,0
+269,정이라고 하자 (feat. 10CM),kr,kr,1,1,0
+270,우리집 (My House),kr,kr,1,1,0
+271,愛を伝えたいだとか,jp,jp,1,1,0
+272,LOVE me,kr,kr,1,1,0
+273,Don't Look Back In Anger,gb,gb,1,1,0
+274,Dance(댄스) (feat. GIRIBOY & Lil Boi (Geeks)),kr,kr,1,1,0
+275,君はロックを聴かない,jp,jp,1,1,0
+276,Golden,au,us,0,0,0
+277,O Nosso Amor,pt,pt,1,1,0
+278,Baila Conmigo (Instrumental),it,?,,,
+279,So Badjon,lu,cv,0,0,0
+280,Preta,lu,pt,0,0,0
+281,Unstoppable,au,au,1,1,0
+282,Belakina Kavithe,lu,in,0,0,0
+283,Janice STFU,ca,ca,1,1,0
+284,MONTAGEM BATCHI,ru,?,,,
+285,THROW,us,us,1,1,0
+286,Vida Kim Skodji (feat. Petcha),lu,cv,0,0,0
+287,good 4 u,us,us,1,1,0
+288,Toma Toma Vapo Vapo,br,br,1,1,0
+289,Aerolinea Carrillo (feat. Gerardo Ortiz),us,us,1,1,0
+290,Therefore I Am,us,us,1,1,0
+291,El Papel Cambio,mx,mx,1,1,0
+292,Linda Mujer,mx,mx,1,1,0
+293,Tusa,co,co,1,1,0
+294,Todo Lo Fue,mx,mx,1,1,0
+295,Hasta la Raíz,mx,mx,1,1,0
+296,Te Soñé,pe,pr,0,0,0
+297,GTA,mx,mx,1,1,0
+298,YaMeFui,ar,ar,1,1,0
+299,Cuando No Era Cantante (Remix),ar,mx,0,0,0
+300,La Loca (En Vivo),mx,mx,1,1,0
+301,กลับมาเพื่อบอกลา (Just To Let Me Know),ng,th,0,0,0
+302,Arike,ng,ng,1,1,0
+303,You,ng,ng,1,1,0
+304,Mad Over You,ng,ng,1,1,0
+305,Time to Party (feat. Diamond Platnumz),ng,ng,1,1,0
+306,Ameno Amapiano (Remix),zw,ng,0,0,0
+307,Free,ng,ng,1,1,0
+308,Lova Lova (feat. Duncan Mighty),ng,ng,1,1,0
+309,WHY LOVE,ng,ng,1,1,0
+310,Kun Faya Kun (Be and it is),ng,ng,1,1,0
+311,You No Dey Use Me Play,ng,us,0,0,0
+312,Ameno,fr,fr,1,1,0
+313,Do It To It (feat. Cherish),us,us,1,1,0
+314,Mahboul Ana,be,ma,0,0,0
+315,Close To Me,gb,gb,1,1,0
+316,Surface Pressure,us,us,1,1,0
+317,Drip (feat. Dopebwoy & Leafs),nl,nl,1,1,0
+318,Monster,ca,ca,1,1,0
+319,Hotelschool,nl,nl,1,1,0
+320,SOS (feat. Aloe Blacc),se,se,1,1,0
+321,Vanavond (Uit M'n Bol),nl,nl,1,1,0
+322,Praat Met Mij (feat. Idaly & Yade Lauren),nl,nl,1,1,0
+323,As It Was,gb,gb,1,1,0
+324,Speciaal (feat. KAEH),nl,nl,1,1,0
+325,My Hometown (Live),us,us,1,1,0
+326,Blueberry Faygo,us,us,1,1,0
+327,Love Someone,dk,dk,1,1,0
+328,Praise The Lord (Da Shine) (feat. Skepta),us,us,1,1,0
+329,Rockin' Around The Christmas Tree,us,us,1,1,0
+330,Dirty Diana,us,us,1,1,0
+331,Amazonia,fr,fr,1,1,0
+332,Backyard Boy,us,us,1,1,0
+333,Let You Love Me,gb,gb,1,1,0
+334,Never Really Over,us,us,1,1,0
+335,Opalite,us,us,1,1,0
+336,Legends,us,us,1,1,0
+337,YES or YES,kr,kr,1,1,0
+338,Heartbreak Anniversary,us,us,1,1,0
+339,Confessions of a Dangerous Mind,us,us,1,1,0
+340,She Want a Nigga Like Me (feat. Da Real Gee Money &  Lil Jerrid ),us,us,1,1,0
+341,GHOST BUSTERS (feat. Ski Mask The Slump God),us,us,1,1,0
+342,Cold Shoulder,gb,gb,1,1,0
+343,The Take (feat. Chris Brown),ca,ca,1,1,0
+344,They Don't Know (feat. Savage),nz,nz,1,1,0
+345,when the party's over,us,us,1,1,0
+346,Diamonds,bb,us,0,0,0
+347,Keep It Different,nz,au,0,0,0
+348,MOONLIGHT,us,us,1,1,0
+349,Cochinae (feat. King Savagge),cl,cl,1,1,0
+350,Базовый минимум,ru,ru,1,1,0
+351,Los Malvekes,cl,cl,1,1,0
+352,Verano Rosa,co,co,1,1,0
+353,Locked Out Of Heaven,us,us,1,1,0
+354,Blanco,co,co,1,1,0
+355,Sazón De Mulata,pe,cu,0,0,0
+356,The One That Got Away,us,us,1,1,0
+357,"La Forma En Que Me Miras (feat. Sammy, Myke Towers, Lenny Tavárez & Rafa Pabón)",pe,pr,0,0,0
+358,Beauty And A Beat (feat. Nicki Minaj),ca,ca,1,1,0
+359,Tú Me Dejaste De Querer (feat. Niño de Elche & La Húngara  ),es,es,1,1,0
+360,Fuentes de Ortiz,mx,mx,1,1,0
+361,DOM,pl,pl,1,1,0
+362,Ja się z Tobą nie Ożenie,pl,pl,1,1,0
+363,Wodospady,pl,pl,1,1,0
+364,Chyba że z Tobą,pl,pl,1,1,0
+365,Róże,pl,pl,1,1,0
+366,Najwyżej zostaniemy najwyżej,pl,pl,1,1,0
+367,Fitness,pl,pl,1,1,0
+368,Zabiorę Cię Tam,pl,pl,1,1,0
+369,Impreza,pl,pl,1,1,0
+370,ZAKOCHANE PARY XD,pl,pl,1,1,0
+371,Trofea,pl,pl,1,1,0
+372,PASSO BEM SOLTO (Slowed),ru,it,0,0,0
+373,"MT Eu Fiquei Com Uma Puta, Uma Puta Vontade VS Beat Serie Gold",pt,br,0,0,0
+374,Mo Bamba,us,us,1,1,0
+375,Posturado E Calmo,br,br,1,1,0
+376,Paradise,it,it,1,1,0
+377,Ai preto,br,br,1,1,0
+378,VERMELHO,br,br,1,1,0
+379,ELA PIROU NA DODGE RAM,br,br,1,1,0
+380,Malvada,br,br,1,1,0
+381,Assobia Para O Lado,pt,pt,1,1,0
+382,All I Want for Christmas Is You,us,us,1,1,0
+383,VAI VAI TRAIR,ru,?,,,
+384,DAMN / SKY (feat. ProfJam),pt,pt,1,1,0
+385,Manele,ro,ro,1,1,0
+386,Doar vina ta,ro,ro,1,1,0
+387,"E Mult, E Greu!",ro,ro,1,1,0
+388,Campion,ro,ro,1,1,0
+389,Cum O Dai Tu,ro,ro,1,1,0
+390,Show cu Banii,ro,ro,1,1,0
+391,Marimea J-Lo (feat. Ghita Adriano),ro,ro,1,1,0
+392,Fetele din mahala,ro,ro,1,1,0
+393,Lose Control,it,it,1,1,0
+394,Ton de reggaeton,ro,ro,1,1,0
+395,Lume,ro,ro,1,1,0
+396,La Comanda Ta,ro,ro,1,1,0
+397,Habibi,rs,rs,1,1,0
+398,YIN & YANG,rs,rs,1,1,0
+399,Smoke Tour,rs,rs,1,1,0
+400,Matorac,rs,rs,1,1,0
+401,Oci Plave,rs,rs,1,1,0
+402,FRIZBI,rs,rs,1,1,0
+403,Zmaj,bg,rs,0,0,0
+404,Limun,rs,rs,1,1,0
+405,TRECA PRINCEZA,rs,rs,1,1,0
+406,Želja,rs,rs,1,1,0
+407,Napumpam i ćao,rs,rs,1,1,0
+408,Ja sam!,rs,rs,1,1,0
+409,Матовый седан,ru,ru,1,1,0
+410,Никола Тесла,ru,ru,1,1,0
+411,Колыбельная,il,ru,0,0,0
+412,Детский дом (Live),ru,ru,1,1,0
+413,ONA - ONO,ru,ru,1,1,0
+414,Love Nwantiti (ah ah ah) (feat. Joeboy & Kuami Eugene),lu,ng,0,0,0
+415,Снег кружится,ru,ru,1,1,0
+416,неболей,ru,ru,1,1,0
+417,По весне,ru,ru,1,1,0
+418,O'zim,ru,uz,0,0,0
+419,Падал белый снег,ru,ru,1,1,0
+420,Душа,ru,ru,1,1,0
+421,Shut Down,kr,kr,1,1,0
+422,She Gets Away With Everything,se,us,0,0,0
+423,Flickan i en Cole Porter-sång (Live),se,se,1,1,0
+424,That’s So True,us,us,1,1,0
+425,3lash | علاش,se,sy,0,0,0
+426,Dujem,de,xk,0,0,0
+427,euphoria,us,us,1,1,0
+428,Hej Monica,se,se,1,1,0
+429,SHAKIRA,es,ar,0,0,0
+430,وش جابك قلي وش جابك,se,ly,0,0,0
+431,LOVE DIVE,kr,kr,1,1,0
+432,(Dree Low & Mahmoud Al Gayath),se,se,1,1,0
+433,CISTAK,tr,tr,1,1,0
+434,Dert Olur,tr,tr,1,1,0
+435,Affettim,tr,tr,1,1,0
+436,Şerbetli,tr,tr,1,1,0
+437,Yerle Yeksan,tr,tr,1,1,0
+438,Med Cezir,tr,tr,1,1,0
+439,Kafa,tr,tr,1,1,0
+440,Gündüzüm Seninle,tr,tr,1,1,0
+441,Bilmem Mi?,tr,tr,1,1,0
+442,Waka Waka (This Time for Africa),co,co,1,1,0
+443,Ümit Hırsızı,tr,tr,1,1,0
+444,beni beni,tr,tr,1,1,0
+445,Kuna,tz,tz,1,1,0
+446,Running (To You),ng,ng,1,1,0
+447,Tobetsa,za,za,1,1,0
+448,Mbosso ft Jaivah - Dokta (feat. Dj Awakening),tz,tz,1,1,0
+449,Usikiaye Maombi,ke,ke,1,1,0
+450,Wacha Waone (feat. Martha Mwaipaja),tz,tz,1,1,0
+451,Ukinichiti,tz,tz,1,1,0
+452,NIKAGONGEE (REMIX) (Baddest 47 & Shilole),tz,tz,1,1,0
+453,UNANIONA,tz,tz,1,1,0
+454,Kama Si Wewe,tz,tz,1,1,0
+455,Mama,tz,tz,1,1,0
+456,You Better Go,tz,tz,1,1,0
+457,SuperSTAR,ua,ua,1,1,0
+458,Асфальт,ru,ru,1,1,0
+459,Скрябін – Місця Щасливих Людей,ua,ua,1,1,0
+460,Вахтерам,ua,ua,1,1,0
+461,A Cuckoo,ru,ru,1,1,0
+462,Витаминка,by,by,1,1,0
+463,Додому,ua,ua,1,1,0
+464,Тайною,ua,ua,1,1,0
+465,Мандаринка,ru,ru,1,1,0
+466,Хвилі (feat. Jerry Heil),ua,ua,1,1,0
+467,Ой на горі,ua,ua,1,1,0
+468,Увезите меня на Дип-хаус,ru,ru,1,1,0
+469,Tattoo,se,se,1,1,0
+470,Kyoyoya (feat. Prince Omar & John Blaq),ug,ug,1,1,0
+471,Happy Birthday,ug,ug,1,1,0
+472,Sanyu,ug,ug,1,1,0
+473,Vibration,ng,ng,1,1,0
+474,Togwawo (feat. Black Shuga),ug,ug,1,1,0
+475,Stay,ug,ug,1,1,0
+476,"Nzalina (feat. Winnie Nwagi, Spice Diana,  DAX VIBEZ  & KAPEKE)",ug,ug,1,1,0
+477,ON YOU,ug,ng,0,0,0
+478,MALAMU,ug,ug,1,1,0
+479,Sipimika (Remix),ug,ug,1,1,0
+480,Tikula,ug,ug,1,1,0
+481,Cuban Links (feat. Kevin Gates),us,us,1,1,0
+482,Long Live,us,us,1,1,0
+483,16 CARRIAGES,us,us,1,1,0
+484,Double Up (feat. Belly & DOM KENNEDY),us,us,1,1,0
+485,NO,us,us,1,1,0
+486,Collide (feat. Tyga),us,us,1,1,0
+487,Forever,us,us,1,1,0
+488,Qué Onda Perdida,mx,mx,1,1,0
+489,Boyz Don’t Cry,us,us,1,1,0
+490,him all along,us,us,1,1,0
+491,23 Island,us,us,1,1,0
+492,My Oh My (feat. DaBaby),cu,us,0,0,0
+493,Di'kota Tsa Swervo,za,za,1,1,0
+494,Kisses in the Moonlight,us,us,1,1,0
+495,SODA POP,nz,us,0,0,0
+496,Wayengenalutho,za,za,1,1,0
+497,What Was I Made For?,us,us,1,1,0
+498,This Time It's Love,ca,ca,1,1,0
+499,Die Land,za,za,1,1,0
+500,Red Card,za,za,1,1,0

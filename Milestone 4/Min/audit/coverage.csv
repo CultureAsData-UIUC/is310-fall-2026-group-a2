@@ -1,0 +1,6 @@
+market_code,market_name,weeks_in_2026_file,first_week,last_week,gap_days,original_week_present
+us,United States,11,2026-01-01,2026-10-08,28,0
+br,Brazil,11,2026-01-01,2026-10-08,28,0
+ng,Nigeria,11,2026-01-01,2026-10-08,28,0
+kr,South Korea,11,2026-01-01,2026-10-08,28,0
+global,Global,42,2026-01-01,2026-10-15,7,1

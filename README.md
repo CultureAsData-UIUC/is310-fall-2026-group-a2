@@ -19,7 +19,7 @@ Throughout this semester, Group A2 investigates how musical expression, recorded
 
 | Assignment Directory | Topic & Description | Primary Deliverable |
 | :--- | :--- | :--- |
-| [`mass-digitization/`](./mass-digitization/README.md) | **Mass Digitization, Digital Libraries, and Data Retirement**<br>Hands-on exploration of HathiTrust, the African American Periodical Poetry dataset, the Lenna image retirement case study, and a comprehensive investigation of digital audio objects, acoustic archives, OMR, and sound refusal protocols. | [Assignment Report & Synthesis](./mass-digitization/README.md) |
+| [`mass-digitization/`](./Group%20A2/README.md) | **Mass Digitization, Digital Libraries, and Data Retirement**<br>Hands-on exploration of HathiTrust, the African American Periodical Poetry dataset, the Lenna image retirement case study, and a comprehensive investigation of digital audio objects, acoustic archives, OMR, and sound refusal protocols. | [Assignment Report & Synthesis](./Group%20A2/README.md) |
 
 ---
 
@@ -29,6 +29,12 @@ Throughout this semester, Group A2 investigates how musical expression, recorded
 | :--- | :--- |
 | Min Kim | [Initial Spotify chart dataset, documentation, and audit plan](./Milestone%202/Min/README.md) |
 | Darren Jin | [TikTok song fragments dataset, documentation, and audit plan](./Milestone%202/Darren/milestone2.md) |
+
+## Individual Milestone 4 Work
+
+| Contributor | Final project |
+| :--- | :--- |
+| Min Kim | [When Does a Hit Become Global? — essay, custom verification dataset, and archive audit](./Milestone%204/Min/README.md) |
 
 ## Team Members & Responsibilities
 

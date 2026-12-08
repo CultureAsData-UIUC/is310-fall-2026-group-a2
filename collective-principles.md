@@ -79,6 +79,10 @@ They cover published music data such as charts, metadata databases and platform 
 
 Darren drafted the principle titles, claims, recommended practices and his own evidence. The dated history of the project, individual contributions and the division of labor are in [`Group A2/group-work-log.md`](Group%20A2/group-work-log.md).
 
+### Min's contributed evidence (December 7, 2026)
+
+Min's [Spotify chart audit](Milestone%204/Min/audit/README.md) adds evidence for Principles 1, 2, 3, and 4. The original 50 positions remain beside verification decisions; 40 national positions lack the same date in the audited archive. The three-date comparison shows that zero overlap with Global Top 10 can become a match at Top 200. In the source's YouTube validation sample, preserving PR and US as distinct codes gives 424/490 agreements, while the supplied equivalence rule gives 435/490. These results support keeping originals, naming the unit and cutoff, recording missing dates, and making classification rules visible. They are Min's contribution for the group's synthesis, not a claim that the whole group has discussed or approved new principles.
+
 ## Works Cited
 
 Liu, A. Y., & Taneja, H. (2025). Visibility of K-pop in the U.S.: Global rankings, "audience mis-aggregation," and mainstream attention to niche genre. *Convergence, 31*(3), 862–881. https://doi.org/10.1177/13548565251320755
