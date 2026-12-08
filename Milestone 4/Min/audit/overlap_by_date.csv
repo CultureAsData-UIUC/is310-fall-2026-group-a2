@@ -1,0 +1,13 @@
+week_end,market_code,market_name,country_top_n,overlap_global_top10,overlap_global_top200,matched_top10_titles,match_method
+2026-08-13,us,United States,10,4,10,Earrings | Loser | petal | hate that i made you love me,Spotify track ID
+2026-08-13,br,Brazil,10,0,1,,Spotify track ID
+2026-08-13,ng,Nigeria,10,0,0,,Spotify track ID
+2026-08-13,kr,South Korea,10,0,2,,Spotify track ID
+2026-09-10,us,United States,10,4,9,BbY WOW | Earrings | the cure | Loser,Spotify track ID
+2026-09-10,br,Brazil,10,0,0,,Spotify track ID
+2026-09-10,ng,Nigeria,10,0,0,,Spotify track ID
+2026-09-10,kr,South Korea,10,0,1,,Spotify track ID
+2026-10-08,us,United States,10,6,10,Patient Zero | Nicole Kidman | Earrings | BbY WOW | stupid song | the cure,Spotify track ID
+2026-10-08,br,Brazil,10,0,1,,Spotify track ID
+2026-10-08,ng,Nigeria,10,0,0,,Spotify track ID
+2026-10-08,kr,South Korea,10,0,0,,Spotify track ID

@@ -1,0 +1,10 @@
+{
+  "record_version": "1.0.1",
+  "date": "2026-10-25",
+  "sample_size": 500,
+  "checked_by": "Güncel Gürsel Artıktay",
+  "scope": "all 500 codes checked by the author against their recorded sources and approved",
+  "corrections": 0,
+  "earlier_review": "2026-10-23: 100 songs (all 65 disagreements or uncertain cases and 35 random agreements) checked against their sources, no corrections",
+  "files": "bagimsiz_kodlama_500.csv and dogrulama_sonuclari.csv in validation_sample.zip are unchanged; the approved codes are the codes in those files"
+}

@@ -1,0 +1,174 @@
+{
+  "initial_records": 50,
+  "verification_counts": {
+    "date_not_covered": 40,
+    "credit_disagreement": 3,
+    "agreement_after_credit_normalization": 7
+  },
+  "archive_2026_positions": 96000,
+  "comparison_records": 150,
+  "validation_total": 500,
+  "validation_known_country": 490,
+  "validation_country_agreements": 424,
+  "validation_agreement_on_known": 0.8653061224489796,
+  "validation_agreements_source_rule": 435,
+  "validation_agreement_source_rule": 0.8877551020408163,
+  "equivalence_changed_rows": 11,
+  "source_validation_report": {
+    "n": 500,
+    "n_coded": 490,
+    "n_unknown": 10,
+    "accuracy": 0.8877551020408163,
+    "accuracy_chart_only": 0.5938775510204082,
+    "by_source": {
+      "chart": {
+        "n": 133,
+        "accuracy": 0.7293233082706767
+      },
+      "wikidata": {
+        "n": 357,
+        "accuracy": 0.9467787114845938
+      }
+    },
+    "by_confidence": {
+      "?": {
+        "n": 3,
+        "accuracy": 1.0
+      },
+      "dusuk": {
+        "n": 6,
+        "accuracy": 0.6666666666666666
+      },
+      "orta": {
+        "n": 101,
+        "accuracy": 0.7821782178217822
+      },
+      "yuksek": {
+        "n": 380,
+        "accuracy": 0.9184210526315789
+      }
+    },
+    "accuracy_high_conf": 0.9184210526315789,
+    "n_high_conf": 380,
+    "accuracy_ci95": [
+      0.8567343628525959,
+      0.9127431376252901
+    ],
+    "local_flag_agreement": 0.936734693877551,
+    "local_share_alg": 0.47346938775510206,
+    "local_share_coded": 0.45510204081632655,
+    "local_flag_kappa": 0.8728636234285809,
+    "mismatch_pairs": [
+      [
+        "bb",
+        "us",
+        2
+      ],
+      [
+        "cu",
+        "us",
+        2
+      ],
+      [
+        "de",
+        "xk",
+        2
+      ],
+      [
+        "es",
+        "ar",
+        2
+      ],
+      [
+        "pe",
+        "pr",
+        2
+      ],
+      [
+        "us",
+        "kr",
+        2
+      ],
+      [
+        "lu",
+        "cv",
+        2
+      ],
+      [
+        "ar",
+        "mx",
+        1
+      ],
+      [
+        "ca",
+        "at",
+        1
+      ],
+      [
+        "bj",
+        "ng",
+        1
+      ],
+      [
+        "ch",
+        "al",
+        1
+      ],
+      [
+        "cd",
+        "fr",
+        1
+      ],
+      [
+        "be",
+        "ma",
+        1
+      ],
+      [
+        "bg",
+        "rs",
+        1
+      ],
+      [
+        "at",
+        "de",
+        1
+      ]
+    ],
+    "tr": {
+      "alg_tr_n": 11,
+      "alg_tr_precision": 1.0,
+      "coded_tr_n": 11,
+      "coded_tr_recall": 1.0,
+      "diaspora_tr_origin": 1,
+      "diaspora_tr_rows": [
+        [
+          129,
+          "NENENE",
+          "Fero47",
+          "de",
+          "de"
+        ]
+      ]
+    },
+    "diaspora_total": 72,
+    "human_review": {
+      "date": "2026-10-23",
+      "rows": 100,
+      "composition": "65 uyuşmayan ya da belirsiz satır + 35 rastgele uyuşan satır",
+      "reviewer": "yazar",
+      "corrections": 0,
+      "note": "Yazar 100 satırlık alt örneği inceledi ve kodlanan ülkeleri değiştirmeden onayladı; sizin_karariniz sütunu boş bırakıldı (onay sözlü verildi)."
+    }
+  },
+  "source_author_check": {
+    "record_version": "1.0.1",
+    "date": "2026-10-25",
+    "sample_size": 500,
+    "checked_by": "Güncel Gürsel Artıktay",
+    "scope": "all 500 codes checked by the author against their recorded sources and approved",
+    "corrections": 0,
+    "earlier_review": "2026-10-23: 100 songs (all 65 disagreements or uncertain cases and 35 random agreements) checked against their sources, no corrections",
+    "files": "bagimsiz_kodlama_500.csv and dogrulama_sonuclari.csv in validation_sample.zip are unchanged; the approved codes are the codes in those files"
+  }
+}

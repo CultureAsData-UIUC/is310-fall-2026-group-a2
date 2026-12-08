@@ -1,0 +1,80 @@
+[
+  {
+    "file": "README.md",
+    "sha256": "0c80f159e19e3610cd465262754b3c7fa8a167c40e3d7a82178c36e7a6f2ede1",
+    "source": "https://doi.org/10.5281/zenodo.23645386",
+    "downloaded": "2026-12-07"
+  },
+  {
+    "file": "coding_instruction.txt",
+    "sha256": "6418106142a4a88128b4e883fe0980410921283a9426537c824397311125dde2",
+    "source": "https://doi.org/10.5281/zenodo.23645386",
+    "downloaded": "2026-12-07"
+  },
+  {
+    "file": "dogrulama_sonuclari.csv",
+    "sha256": "ef94ecdd37fc1536f76ad88f0077a4f154a194f8be8c422a0a89c8832fdb6bda",
+    "source": "https://doi.org/10.5281/zenodo.23645386",
+    "downloaded": "2026-12-07"
+  },
+  {
+    "file": "home_overrides.csv",
+    "sha256": "6565b5833d8595f8eb719640dd5df9e9c32580acc495e9e100a9217be9fbc8c8",
+    "source": "https://doi.org/10.5281/zenodo.23645386",
+    "downloaded": "2026-12-07"
+  },
+  {
+    "file": "kworb_us_live.html",
+    "sha256": "3b67fb86a9f84c80c4c463078d62e66bb0f7c49d4984ed226a34989eea527c20",
+    "source": "See ../source_access_checks.csv",
+    "downloaded": "2026-12-07"
+  },
+  {
+    "file": "make_validation_sample.py",
+    "sha256": "d571560420071b459bb01380cc741cbd94c7630b7d5f69e4d6fe89fff468fe22",
+    "source": "https://doi.org/10.5281/zenodo.23645386",
+    "downloaded": "2026-12-07"
+  },
+  {
+    "file": "sp_analyze.py",
+    "sha256": "868068f459d4daae1cc769620b387e6d51c4c3d97529e5810b2ad4bd137753e2",
+    "source": "https://doi.org/10.5281/zenodo.23645386",
+    "downloaded": "2026-12-07"
+  },
+  {
+    "file": "spotify_top200_positions_2026.csv.gz",
+    "sha256": "dbc3c20b02caaa6084c7e3bbde2ee8ec83748af6ec1939c8dd603ba3ab8cda38",
+    "source": "https://doi.org/10.5281/zenodo.23645386",
+    "downloaded": "2026-12-07"
+  },
+  {
+    "file": "spotify_us_dated.html",
+    "sha256": "0597214e869844f25f2456e2a1a60c2ad5b3155b781ce6a294cc1ccf26cbd65d",
+    "source": "See ../source_access_checks.csv",
+    "downloaded": "2026-12-07"
+  },
+  {
+    "file": "validate_eval.py",
+    "sha256": "37275be1862757a2c52c2244de7496303b00294b0c0869bf715e49e8e517200e",
+    "source": "https://doi.org/10.5281/zenodo.23645386",
+    "downloaded": "2026-12-07"
+  },
+  {
+    "file": "validation_author_check.json",
+    "sha256": "747f45a9dc88607b6e39783099c32b2c0043943e8363adc26ae81a52cb08236a",
+    "source": "https://doi.org/10.5281/zenodo.23645386",
+    "downloaded": "2026-12-07"
+  },
+  {
+    "file": "validation_results.json",
+    "sha256": "61ae374858368f3a741675e55e1e46472e2028a0e390be8e655d34ecea2ec4d6",
+    "source": "https://doi.org/10.5281/zenodo.23645386",
+    "downloaded": "2026-12-07"
+  },
+  {
+    "file": "wd_parse.py",
+    "sha256": "facd9f441c19ee862689d30ddc4612469f7f52cd9f45dbda11161ddb295dae93",
+    "source": "https://doi.org/10.5281/zenodo.23645386",
+    "downloaded": "2026-12-07"
+  }
+]

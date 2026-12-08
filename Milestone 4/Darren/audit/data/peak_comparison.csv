@@ -1,0 +1,51 @@
+item_id,song_title,in_dataset,chart_peak_original,chart_peak_corrected,archived_peak,archived_weeks,original_matches_archive
+1,SkeeYee,yes,1,1,1,8,yes
+2,Wassup Gwayy,yes,1,1,1,11,yes
+3,Sky,yes,1,1,1,13,yes
+4,My Love Mine All Mine,yes,1,1,1,34,yes
+5,Mr. Take Ya Bitch,yes,1,1,1,13,yes
+6,Surround Sound,yes,1,1,1,11,yes
+7,All I Want for Christmas Is You,yes,1,1,1,19,yes
+8,Misty,yes,1,1,1,5,yes
+9,Never Lose Me,yes,1,1,1,24,yes
+10,Dance You Outta My Head,yes,1,1,1,19,yes
+11,What You Won't Do for Love,yes,1,1,1,11,yes
+12,End of Beginning,yes,1,1,1,18,yes
+13,Carnival,yes,1,1,1,15,yes
+14,Someday I'll Get It,yes,1,1,1,9,yes
+15,Tell Ur Girlfriend,yes,1,1,1,16,yes
+16,Million Dollar Baby,yes,1,1,1,29,yes
+17,Champagne Coast,yes,1,1,1,30,yes
+18,Juna,yes,1,1,1,6,yes
+19,Alibi,no (excluded),1,,1,9,yes
+20,Kehlani,yes,1,1,1,15,yes
+21,Symphony,yes,1,1,1,6,yes
+22,Disco,yes,1,1,1,8,yes
+23,Rollin',no (excluded),1,,1,4,yes
+24,Forever Young,yes,1,1,1,15,yes
+25,Maps,yes,1,1,1,13,yes
+26,Whatchu Kno About Me,yes,1,1,1,14,yes
+27,Rock,yes,1,1,1,15,yes
+28,Like a Prayer (Choir Version),yes,1,1,1,5,yes
+29,Paper Planes,yes,1,1,1,12,yes
+30,Last Christmas,yes,1,1,1,18,yes
+31,DTMF,yes,1,1,1,4,yes
+32,Tell On Me,no (excluded),1,,1,4,yes
+33,She Will,yes,1,1,1,4,yes
+34,Again,yes,1,1,1,4,yes
+35,Not Like Us,yes,1,1,1,20,yes
+36,Nasty,yes,2,2,2,17,yes
+37,Beautiful Things,yes,1,unknown,2,18,no
+38,BIRDS OF A FEATHER,yes,1,unknown,3,27,no
+39,Hell N Back,yes,1,unknown,2,10,no
+40,i like the way you kiss me,yes,2,2,2,13,yes
+41,Pink Lemonade (Str8 Reload),no (excluded),,,3,12,no
+42,Gata Only,yes,none,none,5,25,no
+43,Pedro,yes,2,2,5,9,no
+44,La Diabla,yes,none,none,7,7,no
+45,Espresso,yes,1,unknown,17,9,no
+46,Please Please Please,yes,1,unknown,2,13,no
+47,Taste,yes,9,9,3,4,no
+48,Collide,yes,1,unknown,not found,0,no
+49,Her Way,yes,1,unknown,not found,0,no
+50,Pretty Little Baby,yes,none,none,not found,0,yes

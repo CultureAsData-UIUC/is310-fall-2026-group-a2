@@ -1,0 +1,23 @@
+Coding instruction given to the coders (original, Turkish), from the Yonerge sheet of kodlama_ornegi_500.xlsx
+
+Amaç: Algoritmanın her şarkıya atadığı "ev ülkesi"nin doğruluğunu ölçmek. 500 şarkı, 43 ülkenin listelerinden slot ağırlıklı ve ülkeye göre katmanlı rastgele seçildi. İki kodlayıcı birbirinden bağımsız kodlar; sonra uyuşma (Cohen kappa) ve algoritma doğruluğu hesaplanır.
+sanatci_ulke: Baş sanatçının (listedeki ilk sanatçı) kariyerinin bağlı olduğu ülke. ISO 2 harfli kod yazın (TR, US, GB, DE, KR, BR, NG ...). Grup ise grubun kurulduğu ülke. Birden çok ülke varsa kariyerin ağırlıklı olduğu ülke; kararsız kalırsanız ikisini noktalı virgülle yazın (TR;DE).
+Diaspora kuralı: Göçmen kökenli sanatçılar (örnek: Almanya doğumlu Türk kökenli rapçi) için kariyerin yürütüldüğü ülke yazılır (DE); diaspora sütununa kökenin ülkesi yazılır (TR). Köken bilgisi yoksa boş bırakın.
+sanatci_ulke_guven: yuksek: Wikipedia ya da resmî kaynakla doğrulandı. orta: dolaylı ipucu (dil, plak şirketi, sosyal medya). dusuk: tahmin. Bulunamadıysa sanatci_ulke sütununa ? yazın.
+sarki_dili: Sözlerin ana dili (Türkçe, İngilizce, İspanyolca, Korece ...). Enstrümantal ise "enstrümantal". İki dil belirginse noktalı virgülle ayırın.
+tur: İsteğe bağlı: pop, rap, arabesk, rock, elektronik, halk, Kore popu, Latin, Afrobeats, film müziği ...
+Kaynaklar: YouTube bağlantısı (video açıklaması, kanal), Wikipedia, Discogs, MusicBrainz, Spotify sanatçı sayfası, plak şirketi sayfası.
+Körlük: Algoritmanın atamasını içeren anahtar dosya ayrı tutulur; kodlama sırasında bakılmaz.
+Süre: Şarkı başına ortalama 1 ila 2 dakika hedeflenir; 500 şarkı için yaklaşık 10 ila 15 saat.
+
+English translation
+
+Purpose: to measure the accuracy of the home country the algorithm assigns to each song. 500 songs were drawn from the charts of the 43 countries, stratified by country and weighted by chart positions. Coders work independently of each other and of the algorithm; agreement (Cohen kappa) and the accuracy of the algorithm are then computed.
+sanatci_ulke (artist country): the country in which the career of the lead artist (the first artist listed) is based, as an ISO two letter code (TR, US, GB, DE, KR, BR, NG ...). For a group, the country where the group was formed. If there are several countries, the one where the career is concentrated; if undecided, write both separated by a semicolon (TR;DE).
+Diaspora rule: for artists of migrant origin (for example a rapper of Turkish origin born in Germany) write the country where the career is conducted (DE) and put the country of origin in the diaspora column (TR). Leave empty if origin is unknown.
+sanatci_ulke_guven (confidence): yuksek (high) = confirmed by Wikipedia or an official source; orta (medium) = indirect clue (language, label, social media); dusuk (low) = guess. If nothing was found, write ? in the country column.
+sarki_dili (song language): main language of the lyrics (Turkish, English, Spanish, Korean ...); "enstrumantal" if instrumental; two languages separated by a semicolon.
+tur (genre): optional: pop, rap, arabesk, rock, electronic, folk, K pop, Latin, Afrobeats, film music ...
+Sources: the YouTube link (video description, channel), Wikipedia, Discogs, MusicBrainz, the Spotify artist page, the label page.
+Blindness: the key file containing the algorithm assignment is kept separately and is not consulted during coding.
+Time: about 1 to 2 minutes per song is targeted; about 10 to 15 hours for 500 songs.

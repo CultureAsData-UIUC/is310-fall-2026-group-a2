@@ -1,0 +1,3 @@
+source,url,checked_at_utc,http_status,observation,direct_numeric_verification
+kworb_us_live,https://kworb.net/spotify/country/us_weekly.html,2026-12-08T05:48:15.753515+00:00,200,Live page shows 2026/12/03; cannot establish the October 15 values.,not_completed
+spotify_us_dated,https://charts.spotify.com/charts/view/regional-us-weekly/2026-10-15,2026-12-08T05:48:16.899023+00:00,200,HTTP 200 returns application shell; requested chart rows and streams were not available in returned HTML.,not_completed
