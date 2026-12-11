@@ -7,13 +7,15 @@
 
 ## Purpose and Scope
 
-These principles are for anyone who turns music into data by working with charts, credits, genre labels or platform pages, including students building a first music dataset and researchers who reuse chart or metadata archives. Darren studied TikTok song fragments and audited the TikTok Billboard Top 50.
+## Purpose and Scope
 
-They cover published music data such as charts, metadata databases and platform pages. They do not cover audio analysis, listener surveys or royalty and payment data, which none of us worked with.
+Purpose of these principles are for anyone who turns music into data by working with charts, credits, genre labels or platform pages, including students building a first music dataset and researchers who reuse chart or metadata archives. They come from four projects. Darren studied TikTok song fragments and audited the TikTok Billboard Top 50. Rachel studied collaborations between pop artists and rap or hip-hop artists from 2010 to 2023 and audited how the MusicBrainz API returns them. Min compared Spotify's country charts for the United States, Brazil, Nigeria and South Korea with its Global chart. Fianna studied how an interactive jazz map represents clubs in Greenwich Village, the East Village and NoHo, and how their jazz styles changed from the 1930s to the 1980s. They cover published music data such as charts, metadata databases and platform pages. They do not cover audio analysis, listener surveys or royalty and payment data, which none of us worked with.
 
 ## How We Developed These Principles
 
-[TEAM: how the datasets, audits, readings and discussions led to these principles, with meeting dates from `group-work-log.md`, and where our projects differ.]
+We started from a shared Milestone 1 essay collection on music digitization, metadata and access. Each member then built one dataset and audited one existing source connected to our shared question. We did not hold formal meetings. We instead coordinated through group Discord channel and a shared Google Doc, compared the problems we ran into, and kept the principles that appeared in at least two projects. Darren drafted the first version of the principles, and each member added evidence from their own project.
+
+Our projects differ in ways that shape how the principles apply. Darren, Rachel and Min study platform data that changes constantly, so dating observations and naming the source layer matter most for them. Fianna studies a historical period that no longer changes but is known only through what someone chose to document, so missing data and interpretive categories matter more than dates of observation. We kept these differences in each principle's limits instead of forcing one answer.
 
 ## Principle 1: Keep the Original Next to the Correction
 
