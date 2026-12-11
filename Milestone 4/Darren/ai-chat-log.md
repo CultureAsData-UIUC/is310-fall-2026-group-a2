@@ -1,6 +1,6 @@
 # AI Use Statement: Milestone 4
 
-I used Claude for data cleaning and checking my numbers.
+I used Claude for data cleaning, writing part of analysis code and checking my numbers.
 
 **Code.** Claude wrote the script that separates my original values from its corrections, the Wayback Machine audit scripts. I ran each one and checked its output against the archived pages and my notes.
 

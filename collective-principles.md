@@ -24,7 +24,7 @@ These differences mean the same principles carry different weight in each projec
 
 **Why it matters:** Music data passes through many hands, including platforms, mirrors, volunteer editors, AI tools and our own cleaning. If a correction overwrites the original, nobody can later check whether the correction was right.
 
-**Evidence:** Darren asked Claude to clean his dataset. Rebuilding the history from Git showed 145 changed cells, 136 of them formatting and 9 of them values. He verified all 9 and moved them into separate columns beside his originals. The archived charts later found four wrong chart peaks that the cleaning had missed, which could only be seen because the originals were kept.
+**Evidence:** Darren asked Claude for data cleaning in Milestone 2. Rebuilding the history from Git showed 145 changed cells, 136 of them formatting and 9 of them values. He verified all 9 and moved them into separate columns beside his originals. The archived charts later found four wrong chart peaks that the cleaning had missed, which could only be seen because the originals were kept.
 
 **Min's evidence:** Min's [verification table](Milestone%204/Min/data/chart_verification.csv) keeps the original chart counts alongside archive counts and verification statuses. Three Global entries retain credit-format disagreement flags, allowing readers to inspect the differences without losing the original credits.
 

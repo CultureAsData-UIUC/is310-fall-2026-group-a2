@@ -2,7 +2,7 @@
 title: "Wait, They Don't Count You Like I Count You"
 subtitle: "TikTok Fragments and the Chart That Reassembled Them"
 author: "Darren Jin"
-date: "2026-12-18"
+date: "2026-12-11"
 group: "A2"
 format:
   html:
@@ -62,7 +62,7 @@ The chart also measured a particular window of time. "Collide" and "Her Way" wer
 
 ## What the Datasets Reveal Together
 
-The two datasets join on song title, so I added the archive's peak and weeks to every row of my dataset, and the join is where they disagree. My chart peaks were wrong for 11 of the 46 recorded songs, all among the comparison songs. Seven were recorded as `1` for songs chosen precisely because they never reached No. 1. Claude, which I had asked to clean the dataset, correctly replaced those seven with `unknown` but missed four others, such as "Gata Only," which I had recorded as never charting and which peaked at 5. When Professor LeBlanc me asked whether I had checked the AI's corrections, I rebuilt my history from Git and found that of 145 changed cells, 136 were formatting and 9 changed values. I verified all of them, kept my originals beside them, and let the archive settle the peaks. The archive was the only source that caught what both of us missed.
+The two datasets join on song title, so I added the archive's peak and weeks to every row of my dataset, and the join is where they disagree. My chart peaks were wrong for 11 of the 46 recorded songs, all among the comparison songs. Seven were recorded as `1` for songs chosen precisely because they never reached No. 1. Claude, which I had asked to clean the dataset, correctly replaced those seven with `unknown` but missed four others, such as "Gata Only," which I had recorded as never charting and which peaked at 5. When Professor LeBlanc asked whether I had checked the AI's corrections, I rebuilt my history from Git and found that of 145 changed cells, 136 were formatting and 9 changed values. I verified all of them, kept my originals beside them, and let the archive settle the peaks. The archive was the only source that caught what both of us missed.
 
 The join also shows the two lists rewarding different things. Seven of my 14 year-end songs ended up `mixed`, against 4 of 32 chart No. 1s. With so few songs this is only a tendency, but it suggests a weekly No. 1 rewards one trend rising fast, while a yearly list rewards a sound used in many ways.
 
@@ -72,7 +72,7 @@ Young (2022) shows that box office charts rank films by one measure and leave ev
 
 My TikTok observations come from one U.S. account with a personalized feed, so the "first five videos" are not a neutral sample. Seven songs and 35 videos are enough to show that song-level codes condense real variation, not to estimate how much. I kept the video screenshots private because they show creators' faces and usernames, and recorded the evidence for each code instead. Someone else could code the same videos differently, and the codebook and evidence column let them disagree with me specifically. Two weeks of the chart are lost, and the chart's own inputs were never public. I did not record who uploaded each sound or whether it linked to a streaming service, so the economic side of making fragments stays outside this dataset.
 
-I used Claude for data collection code, I accepted the code only after its output matched the archived pages and my notes, and I checked every number in this essay against the data files.
+I used Claude for data cleaning, part of analysis code. I accepted the code only after its output matched the archived pages and my notes, and I checked every number in this essay against the data files.
 
 ## Conclusion
 
