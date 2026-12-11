@@ -28,7 +28,9 @@ The Weston entry's 10 links include:
 5 Village Preservation pages (its blog, its Building Blocks database, its campaign page)
 1 government source (NEA Jazz Masters)
 1 personal blog (Jazz Profiles)
-So the map leans heavily on its own content and has no scholarly sources.
+DeVeaux, Scott. "Constructing the Jazz Tradition: Jazz Historiography." Black American Literature Forum 25, no. 3 (1991): 525–560.
+Holt, Fabian. "Genre in Popular Music." University of Chicago Press, 2007.
+ Hayden, Dolores. "The Power of Place: Urban Landscapes as Public History." MIT Press, 1995.
 
 Which neighborhoods, musicians, institutions, and periods receive the most attention?
 

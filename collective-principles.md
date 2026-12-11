@@ -47,6 +47,8 @@ They cover published music data such as charts, metadata databases and platform 
 
 **Evidence:** Four of Darren's 50 selected songs had no TikTok sound page, including "Alibi," a No. 1 song and TikTok's No. 3 global song of 2024. He kept them in a separate file with the reason. Only 75 of the chart's 77 weeks survive in the Wayback Machine, and both missing weeks were No. 1 weeks for "Maps," known now only through Billboard's articles.
 
+On the Interactive Jazz Map, there are only a couple of institutions with recorded styles. So Fianna tried to fill in the styles with various sources as best as she could, but some came up as "unclear" or "mixed". She decided to keep them, to showcase how difficult data collection can be instead of just random noise. 
+
 **Recommended practice:** Keep excluded or missing items in their own file with the reason, and report how much of a source survives.
 
 **Limits or disagreement:** It is not always possible to tell whether something went missing or never existed.
@@ -71,6 +73,16 @@ They cover published music data such as charts, metadata databases and platform 
 
 **Evidence:** Darren's first coding put 14 songs in `other`. Rereading his notes showed that 10 of them meant "no single use," so he added `mixed`, `fan_edit` and `family`. He then coded 35 videos one by one, recording the evidence and his certainty for each. His use categories were adapted from Sadler (2022).
 
+Fianna's evidence for the styles category consists of: 
+The Weston entry's 10 links include:
+2 YouTube recordings
+5 Village Preservation pages (its blog, its Building Blocks database, its campaign page)
+1 government source (NEA Jazz Masters)
+1 personal blog (Jazz Profiles)
+DeVeaux, Scott. "Constructing the Jazz Tradition: Jazz Historiography." Black American Literature Forum 25, no. 3 (1991): 525–560.
+Holt, Fabian. "Genre in Popular Music." University of Chicago Press, 2007.
+ Hayden, Dolores. "The Power of Place: Urban Landscapes as Public History." MIT Press, 1995.
+
 **Recommended practice:** Keep a codebook with definitions and examples, add an evidence or notes field next to each interpretive field, and revise categories openly instead of replacing them.
 
 **Limits or disagreement:** Recording evidence for every row takes time. A carefully chosen subset may be enough to show what a category hides.
@@ -90,3 +102,6 @@ Liu, A. Y., & Taneja, H. (2025). Visibility of K-pop in the U.S.: Global ranking
 Sadler, O. (2022). Defiant amplification or decontextualized commercialization? Protest music, TikTok, and social movements. *Social Media + Society, 8*(2). https://doi.org/10.1177/20563051221094769
 
 Young, L. C. (2022). Film box office charts and the metadata of culture. In M. Burkhardt, D. van Geenen, C. Gerlitz, S. Hind, T. Kaerlein, D. Lämmerhirt, & A. Volmar (Eds.), *Interrogating datafication: Towards a praxeology of data* (pp. 61–82). transcript Verlag. https://doi.org/10.14361/9783839455616-003
+
+## Fianna's contributions (December 11th, 2026)
+Fianna contributed to principle 3, and principle 5. Her project focuses on how collective data looks over time, however, through her dataset and institutions, we can see how that information may get lost, especially as institutions closed due to various circumstances.
