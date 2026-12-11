@@ -28,7 +28,7 @@ The first pattern surprised me, because the viral fragment is usually not the ch
 
 ### Where one row per song broke
 
-My first coding put 14 songs in `other`, more than any real category. When I reread my notes, 10 of those 14 said the top videos used the sound in very different ways, which meant `other` had been doing two jobs, "a use I had not named" and "no single use." So I split them, adding `mixed` for the second and `fan_edit` and `family` for the first. Ten of the eleven songs now coded `mixed` are also coded `unclear` for meaning shift. Without a dominant use I could rarely judge a change in meaning, so the two fields were never fully independent.
+My first coding put 14 songs in `other`, more than any real category. When I reread my notes, 10 of those 14 said the top videos used the sound in very different ways, which meant other had been doing two jobs, "a use I had not named" and no single use. So I split them, adding `mixed` for the second and `fan_edit` and `family` for the first. Ten of the eleven songs now coded `mixed` are also coded `unclear` for meaning shift. Without a dominant use I could rarely judge a change in meaning, so the two fields were never fully independent.
 
 To see what a song-level code hides, I added a small video-level dataset covering the first five visible videos on the sound pages of seven songs, each coded separately with my evidence and certainty. Two results changed how I read my own data.
 
