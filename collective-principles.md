@@ -7,13 +7,16 @@
 
 ## Purpose and Scope
 
-These principles are for anyone who turns music into data by working with charts, credits, genre labels or platform pages, including students building a first music dataset and researchers who reuse chart or metadata archives. Darren studied TikTok song fragments and audited the TikTok Billboard Top 50.
+## Purpose and Scope
 
-They cover published music data such as charts, metadata databases and platform pages. They do not cover audio analysis, listener surveys or royalty and payment data, which none of us worked with.
+Purpose of these principles are for anyone who turns music into data by working with charts, credits, genre labels or platform pages, including students building a first music dataset and researchers who reuse chart or metadata archives. They come from four projects. Darren studied TikTok song fragments and audited the TikTok Billboard Top 50. Rachel studied collaborations between pop artists and rap or hip-hop artists from 2010 to 2023 and audited how the MusicBrainz API returns them. Min compared Spotify's country charts for the United States, Brazil, Nigeria and South Korea with its Global chart. Fianna studied how an interactive jazz map represents clubs in Greenwich Village, the East Village and NoHo, and how their jazz styles changed from the 1930s to the 1980s. They cover published music data such as charts, metadata databases and platform pages. They do not cover audio analysis, listener surveys or royalty and payment data, which none of us worked with.
 
 ## How We Developed These Principles
 
-[TEAM: how the datasets, audits, readings and discussions led to these principles, with meeting dates from `group-work-log.md`, and where our projects differ.]
+We started from a shared Milestone 1 essay collection on music digitization, metadata and access. Each member then built one dataset and audited one existing source connected to our shared question. We did not hold formal meetings. We instead coordinated through group Discord channel and a shared Google Doc, compared the problems we ran into, and kept the principles that appeared in at least two projects. Darren drafted the first version of the principles, and each member added evidence from their own project.
+
+Our projects differ in ways that shape how the principles apply. Darren, Rachel and Min study platform data that changes constantly, so dating observations and naming the source layer matter most for them. Fianna studies a historical period that no longer changes but is known only through what someone chose to document, so missing data and interpretive categories matter more than dates of observation. 
+These differences mean the same principles carry different weight in each project.
 
 ## Principle 1: Keep the Original Next to the Correction
 
@@ -21,7 +24,9 @@ They cover published music data such as charts, metadata databases and platform 
 
 **Why it matters:** Music data passes through many hands, including platforms, mirrors, volunteer editors, AI tools and our own cleaning. If a correction overwrites the original, nobody can later check whether the correction was right.
 
-**Evidence:** Darren asked Claude to clean his dataset. Rebuilding the history from Git showed 145 changed cells, 136 of them formatting and 9 of them values. He verified all 9 and moved them into separate columns beside his originals. The archived charts later found four wrong chart peaks that the cleaning had missed, which could only be seen because the originals were kept.
+**Evidence:** Darren asked Claude for data cleaning in Milestone 2. Rebuilding the history from Git showed 145 changed cells, 136 of them formatting and 9 of them values. He verified all 9 and moved them into separate columns beside his originals. The archived charts later found four wrong chart peaks that the cleaning had missed, which could only be seen because the originals were kept.
+
+**Min's evidence:** Min's [verification table](Milestone%204/Min/data/chart_verification.csv) keeps the original chart counts alongside archive counts and verification statuses. Three Global entries retain credit-format disagreement flags, allowing readers to inspect the differences without losing the original credits.
 
 **Recommended practice:** Add a new column for each corrected value, keep a log of every change, and note which source settled each disagreement.
 
@@ -33,7 +38,9 @@ They cover published music data such as charts, metadata databases and platform 
 
 **Why it matters:** A chart, a credit database and a platform each decide whether a remix, a sped-up sound or a featured artist is the same thing as the original. Those decisions are rarely published, and they change what the totals mean.
 
-**Evidence:** The TikTok Billboard Top 50 listed "Maps" by Yeah Yeah Yeahs as the original 2003 song for eight weeks at No. 1, although TikTok users were circulating a sped-up remix of one chorus line. The same chart listed "Like A Prayer (Choir Version)," a different recording, as its own entry. Liu and Taneja (2025) show how a single Billboard rank can merge very different audiences into one.
+**Evidence:** The TikTok Billboard Top 50 listed "Maps" by Yeah Yeah Yeahs as the original 2003 song for eight weeks at No. 1, although TikTok users were circulating a sped-up remix of one chorus line. The same chart listed "Like A Prayer (Choir Version)," a different recording, as its own entry. Liu and Taneja (2025) show how a single Billboard rank can merge very different audiences into one. From the 57 tracks in Rachel's MusicBrainz audit, 36 were categorized as release groups, 14 as recordings, and 7 as releases. These different categories of entities showed how different levels of representation of the same music could impact the information that researchers are able to collect and compare.
+
+**Min's evidence:** Each row in Min's Spotify dataset represents a chart position, so the same recording can appear separately in a country chart and the Global chart. On August 13, 2026, South Korea's Top 10 had zero matches in Global Top 10 but two in Global Top 200, showing how a [specified cutoff changes the comparison](Milestone%204/Min/audit/overlap_by_date.csv).
 
 **Recommended practice:** Define the unit of each dataset in its README, and record version, credit and source fields so that others can merge or split items differently.
 
@@ -45,7 +52,9 @@ They cover published music data such as charts, metadata databases and platform 
 
 **Why it matters:** Music platforms delete pages, archives miss weeks, and databases leave fields empty. What is absent often shows how a source works and whom it serves.
 
-**Evidence:** Four of Darren's 50 selected songs had no TikTok sound page, including "Alibi," a No. 1 song and TikTok's No. 3 global song of 2024. He kept them in a separate file with the reason. Only 75 of the chart's 77 weeks survive in the Wayback Machine, and both missing weeks were No. 1 weeks for "Maps," known now only through Billboard's articles.
+**Evidence:** Four of Darren's 50 selected songs had no TikTok sound page, including "Alibi," a No. 1 song and TikTok's No. 3 global song of 2024. He kept them in a separate file with the reason. Only 75 of the chart's 77 weeks survive in the Wayback Machine, and both missing weeks were No. 1 weeks for "Maps," known now only through Billboard's articles. Five of the 57 songs that Rachel audited needed additional study, and four of them had no artist credits recovered. This illustrated how, even in cases when the songs themselves are documented, the representation of collaborations may be affected by incomplete or missing recovered metadata.
+
+**Min's evidence:** Forty national-chart positions in Min's original sample lack a same-date record in the audited archive and remain marked `date_not_covered`. Keeping those rows distinguishes missing comparison evidence from a measured overlap of zero.
 
 On the Interactive Jazz Map, there are only a couple of institutions with recorded styles. So Fianna tried to fill in the styles with various sources as best as she could, but some came up as "unclear" or "mixed". She decided to keep them, to showcase how difficult data collection can be instead of just random noise. 
 
@@ -61,6 +70,8 @@ On the Interactive Jazz Map, there are only a couple of institutions with record
 
 **Evidence:** Darren coded "SkeeYee" as a dance sound in October. By December, four of its first five videos were memes. His list of No. 1 songs came from Wikipedia, a secondary source, and only the archived chart pages confirmed it. Young (2022) describes charts as archives that "freeze for posterity a snapshot of what is popular" but also as "a finite and disposable form" replaced by the next chart (p. 74), so a chart is itself a record that can be lost.
 
+**Min's evidence:** Min's [coverage audit](Milestone%204/Min/audit/coverage.csv) found that the selected national charts were sampled every 28 days, while Global was weekly. The October 15 national sample therefore cannot be checked by silently substituting the archive's October 8 chart.
+
 **Recommended practice:** Add an observed-date column and a source column to every dataset, and link to an archived copy of the page whenever possible.
 
 **Limits or disagreement:** Archives are incomplete too. The Wayback Machine itself missed two weeks of the chart.
@@ -72,6 +83,10 @@ On the Interactive Jazz Map, there are only a couple of institutions with record
 **Why it matters:** Genre and use labels look like facts in a spreadsheet, but they are judgments. Without the evidence, another researcher cannot agree or disagree with them.
 
 **Evidence:** Darren's first coding put 14 songs in `other`. Rereading his notes showed that 10 of them meant "no single use," so he added `mixed`, `fan_edit` and `family`. He then coded 35 videos one by one, recording the evidence and his certainty for each. His use categories were adapted from Sadler (2022).
+
+**Min's evidence:** In the archive's YouTube validation sample, keeping Puerto Rico and U.S. country codes distinct yields 424/490 agreements, while the supplied evaluator's equivalence rule yields 435/490. Min preserves [both calculations and the eleven affected cases](Milestone%204/Min/audit/country_rule_sensitivity.csv), making the classification choice behind the reported agreement visible.
+
+**Min's evidence:** In the archive's YouTube validation sample, keeping Puerto Rico and U.S. country codes distinct yields 424/490 agreements, while the supplied evaluator's equivalence rule yields 435/490. Min preserves [both calculations and the eleven affected cases](Milestone%204/Min/audit/country_rule_sensitivity.csv), making the classification choice behind the reported agreement visible.
 
 Fianna's evidence for the styles category consists of: 
 The Weston entry's 10 links include:
@@ -91,9 +106,9 @@ Holt, Fabian. "Genre in Popular Music." University of Chicago Press, 2007.
 
 Darren drafted the principle titles, claims, recommended practices and his own evidence. The dated history of the project, individual contributions and the division of labor are in [`Group A2/group-work-log.md`](Group%20A2/group-work-log.md).
 
-### Min's contributed evidence (December 7, 2026)
+Rachel's MusicBrainz audit offers evidence to Principles 2 and 3 through analyzing differences in entity types, missing artist credits, and limitations of automated string matching. Her research shows how classification and computational techniques might affect the representation of musical collaboration.
 
-Min's [Spotify chart audit](Milestone%204/Min/audit/README.md) adds evidence for Principles 1, 2, 3, and 4. The original 50 positions remain beside verification decisions; 40 national positions lack the same date in the audited archive. The three-date comparison shows that zero overlap with Global Top 10 can become a match at Top 200. In the source's YouTube validation sample, preserving PR and US as distinct codes gives 424/490 agreements, while the supplied equivalence rule gives 435/490. These results support keeping originals, naming the unit and cutoff, recording missing dates, and making classification rules visible. They are Min's contribution for the group's synthesis, not a claim that the whole group has discussed or approved new principles.
+Min added project evidence under Principles 1–5, with links to the preserved verification, coverage, overlap, and classification-sensitivity tables.
 
 ## Works Cited
 

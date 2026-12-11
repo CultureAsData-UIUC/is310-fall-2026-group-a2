@@ -1,54 +1,72 @@
-# IS 310: Culture As Data — Group A2 Repository
+# How Platforms and Institutions Categorize Music
 
-Welcome to the collaborative repository for **Group A2** in **IS 310: Culture As Data (Fall 2026)** at the School of Information Sciences, University of Illinois Urbana-Champaign (UIUC).
+**IS 310 Culture as Data · Fall 2026 · Group A2**  
+School of Information Sciences, University of Illinois Urbana-Champaign  
+Min Kim · Darren Jin · Rachel Tam · Fianna Sullivan
 
----
+This repository holds Group A2's final projects. Each of us built a music dataset and audited an existing source of music data, and together we wrote a set of principles for anyone who turns music into data.
 
-## Group Overview & Cultural Data Focus
+## Our shared topic
 
-* **Group Identifier**: Group A2
-* **Semester Cultural Data Theme**: **Music, Sound, and Audio Culture**
-* **Repository**: [`CultureAsData-UIUC/is310-fall-2026-group-a2`](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-a2)
+Our cultural data type is **published music data**, the charts, credit databases, platform pages and maps that sort music into genres, rankings and other categories. We asked how platforms and institutions organize music this way, and what each category leaves out. Our four projects look at a TikTok chart, a music credit database, Spotify's country and Global charts, and a historical map of jazz clubs.
 
-### Thematic Focus: Music, Sound, and Audio Culture
-Throughout this semester, Group A2 investigates how musical expression, recorded sound, acoustic artifacts, and sonic cultures are captured, quantified, digitized, curated, and governed as data. Music sits at the complex intersection of artistic subjectivity, continuous physical acoustics (analog sound waves), discrete symbolic notation (scores and MIDI), industrial copyright enclosures (recording labels and streaming algorithms), and community cultural heritage (folk traditions, oral histories, and sacred sounds).
+## Collective principles
 
----
+From our four projects we wrote five principles. The full document, with evidence from each project and the limits of each principle, is in [`collective-principles.md`](collective-principles.md).
 
-## Assignments & Projects Directory
+1. Keep the original next to the correction
+2. Decide what counts as one item before you count
+3. Treat missing data as evidence
+4. Date every observation and name the layer you read
+5. Show the evidence behind every interpretive category
 
-| Assignment Directory | Topic & Description | Primary Deliverable |
-| :--- | :--- | :--- |
-| [`mass-digitization/`](./Group%20A2/README.md) | **Mass Digitization, Digital Libraries, and Data Retirement**<br>Hands-on exploration of HathiTrust, the African American Periodical Poetry dataset, the Lenna image retirement case study, and a comprehensive investigation of digital audio objects, acoustic archives, OMR, and sound refusal protocols. | [Assignment Report & Synthesis](./Group%20A2/README.md) |
+## Individual projects
 
----
+| Member | Project | Data essay | Dataset | Start here |
+|---|---|---|---|---|
+| Darren Jin | TikTok song fragments and an audit of the TikTok Billboard Top 50 | [data-essay.qmd](Milestone%204/Darren/data-essay.qmd) | [tiktok_fragments_v2.csv](Milestone%204/Darren/data/tiktok_fragments_v2.csv) | [README](Milestone%204/Darren/README.md) |
+| Rachel Tam | Pop and hip-hop collaborations and an audit of the MusicBrainz API | [data-essay-template.qmd](Milestone%204/Rachel/data-essay-template.qmd) | [music_collaborations_dataset.csv](Milestone%204/Rachel/data/music_collaborations_dataset.csv) | [README](Milestone%204/Rachel/code/README.md) |
+| Min Kim | When a hit becomes "global" on Spotify's country and Global charts | [data-essay.md](Milestone%204/Min/data-essay.md) | [chart_verification.csv](Milestone%204/Min/data/chart_verification.csv) | [README](Milestone%204/Min/README.md) |
+| Fianna Sullivan | Jazz styles in Greenwich Village, the East Village and NoHo clubs, and an audit of an interactive jazz map | [FIANNA: add essay link] | [Jazz_Map_1930_1980.csv](Milestone%204/Fianna/Jazz_Map_1930_1980.csv) | [README](Milestone%204/Fianna/README.md) |
 
-## Individual Milestone 2 Work
+Each project folder holds the dataset, the audit data and code, a notebook or analysis script, documentation, and an AI use statement.
 
-| Contributor | Deliverables |
-| :--- | :--- |
-| Min Kim | [Initial Spotify chart dataset, documentation, and audit plan](./Milestone%202/Min/README.md) |
-| Darren Jin | [TikTok song fragments dataset, documentation, and audit plan](./Milestone%202/Darren/milestone2.md) |
+## How the repository is organized
 
-## Individual Milestone 4 Work
+```
+README.md                   this overview
+LICENSE                     license for the whole repository
+collective-principles.md    our five principles, with evidence from each project
+Group A2/
+  README.md                 Milestone 1 group essay collection on music digitization and access
+  group-work-log.md         who did what, and the decisions we made together
+Milestone 1/                planning documents and instructor feedback
+Milestone 2/                each member's first dataset and audit plan, kept as a record
+Milestone 4/                final projects, one folder per member
+  Darren/  Fianna/  Min/  Rachel/
+```
 
-| Contributor | Final project |
-| :--- | :--- |
-| Min Kim | [When Does a Hit Become Global? — essay, custom verification dataset, and archive audit](./Milestone%204/Min/README.md) |
+Milestone 2 folders are kept unchanged so the growth from our first drafts to our final work stays visible.
 
-## Team Members & Responsibilities
+## Reuse guidelines
 
-| Name | Role / Area of Contribution | GitHub Handle |
-| :--- | :--- | :--- |
-| **Min Kim** | Research Lead & Technical Architecture (HathiTrust & OCR Evaluation, Digital Audio Formats, Repository Setup) | [@lunana-7](https://github.com/lunana-7) |
-| **Darren Jin** | Archival & Rights Specialist (HathiTrust Access, Kahle Universal Access, Streaming Licensing) | [@ajjin513](https://github.com/ajjin513) |
-| **Rachel Tam** | Music Data & Metadata Specialist (OMR vs. OCR, Born-Digital Audio, MusicBrainz, Sound Archives) | [@rtam721](https://github.com/rtam721) |
-| **Fianna Sullivan** | Synthesis & Discussion Coordinator (Tripartite Synthesis, Key Findings & Class Discussion Questions) | [@fiannasullivan](https://github.com/fiannasullivan) |
-| **Aoife** | Data Ethics & Cultural Curation Specialist (Lenna Case Study, Data Retirement Protocols, Sound Refusal & CARE Principles) | Contributor |
+- **License.** Data and documentation are shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), and code under the MIT License. See [`LICENSE`](LICENSE). Please credit IS 310 Group A2 and the member whose project you use.
+- **What the license does not cover.** Song lyric excerpts, screenshots of TikTok and other platforms, archived chart pages and third-party datasets belong to their owners.
+- **Start from each project's README.** It explains the sources, fields, categories and limits of that dataset, and how to rerun its code.
+- **Read interpretive fields as judgments.** Genre, style, use and meaning labels were assigned by one person on a recorded date. Each project documents how those decisions were made.
+- **Check dates and sources before comparing.** Platform data changes over time, and several of our sources are mirrors or archives of pages that no longer exist.
 
----
+## How we worked
 
-## Course Information
-* **Course**: IS 310 — Culture As Data (Fall 2026)
-* **Instructor**: Prof. [Course Staff]
-* **Institution**: School of Information Sciences, University of Illinois Urbana-Champaign
+We coordinated through our group Discord channel and a shared Google Doc. Each member led one project, and shared work such as the planning document, folder structure, license, collective principles and presentation was divided among us. Contributions and decisions are recorded in [`Group A2/group-work-log.md`](Group%20A2/group-work-log.md) and in the commit history.
+
+## Team
+
+| Name | Final project | GitHub |
+|---|---|---|
+| Min Kim | Spotify country and Global charts | [@lunana-7](https://github.com/lunana-7) |
+| Darren Jin | TikTok song fragments and the TikTok Billboard Top 50 | [@ajjin513](https://github.com/ajjin513) |
+| Rachel Tam | Pop and hip-hop collaborations in MusicBrainz | [@rtam721](https://github.com/rtam721) |
+| Fianna Sullivan | Jazz clubs on an interactive map | [@fiannasullivan](https://github.com/fiannasullivan) |
+
+Aoife and Mazen Aleem contributed to the Milestone 1 essay collection.

@@ -1,4 +1,9 @@
-# AI Chat Log: Milestone 2
-I used Claude to plan my project after our group theme changed, to write my data entry tool (`tiktok_data_entry.py`) and analysis script (`analyze_dataset.py`), and to choose a selection rule for my 50 songs. I asked Claude to revise my analysis script from my earlier CLI assignment.
+# AI Use Statement: Milestone 4
 
-After collection, Claude fixed release years, evidence paths, impossible chart peaks, and genre source labels in my CSV, and made grammar enhancement on the reflection sections of `milestone2.md` from my data.
+I used Claude for data cleaning, writing part of analysis code and checking my numbers, grammar of my essay.
+
+**Code.** Claude wrote the script that separates my original values from its corrections, the Wayback Machine audit scripts. I ran each one and checked its output against the archived pages and my notes.
+
+At Milestone 2, Claude cleaned my dataset. I later found it had changed 145 cells, 9 of them values. I verified all 9, kept my originals in separate columns, and logged every change in `data/ai_corrections_log.csv`. The archive showed Claude had missed four other wrong chart peaks.
+
+I treated everything Claude produced as a draft to check, because it made mistakes along the way, such as miscounting my wrong chart peaks.
