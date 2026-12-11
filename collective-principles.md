@@ -7,8 +7,6 @@
 
 ## Purpose and Scope
 
-## Purpose and Scope
-
 Purpose of these principles are for anyone who turns music into data by working with charts, credits, genre labels or platform pages, including students building a first music dataset and researchers who reuse chart or metadata archives. They come from four projects. Darren studied TikTok song fragments and audited the TikTok Billboard Top 50. Rachel studied collaborations between pop artists and rap or hip-hop artists from 2010 to 2023 and audited how the MusicBrainz API returns them. Min compared Spotify's country charts for the United States, Brazil, Nigeria and South Korea with its Global chart. Fianna studied how an interactive jazz map represents clubs in Greenwich Village, the East Village and NoHo, and how their jazz styles changed from the 1930s to the 1980s. They cover published music data such as charts, metadata databases and platform pages. They do not cover audio analysis, listener surveys or royalty and payment data, which none of us worked with.
 
 ## How We Developed These Principles

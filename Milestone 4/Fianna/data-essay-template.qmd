@@ -47,12 +47,10 @@ Going back to my main question, “How does the Village Preservation Jazz Map re
 
 ## Reproducibility and Reuse
 
-- **Group repository:** [Repository name](https://github.com/)
-- **Custom dataset:** [Dataset filename or folder](https://github.com/)
-- **Notebook and code:** [Notebook or code folder](https://github.com/)
-- **Documentation:** [README or data dictionary](https://github.com/)
-- **License and reuse conditions:** Replace this text with the relevant license and any ethical or practical limits on reuse.
-- **Suggested citation:** Replace this text with a citation for your dataset and essay.
+- **Group repository:** CultureAsData-UIUC/is310-fall-2026-group-a2 
+- **Custom dataset:** is310-fall-2026-group-a2/Milestone 4/Fianna/Jazz_Map_1930_1980.csv at main · CultureAsData-UIUC/is310-fall-2026-group-a2 
+- **Notebook and code:** is310-fall-2026-group-a2/Milestone 4/Fianna/analysis.py at main · CultureAsData-UIUC/is310-fall-2026-group-a2 
+- **Documentation:** is310-fall-2026-group-a2/Milestone 4/Fianna/analysis.md at main · CultureAsData-UIUC/is310-fall-2026-group-a2 
 
 ## Works Cited
 
