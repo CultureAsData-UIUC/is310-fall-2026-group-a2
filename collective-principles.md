@@ -33,7 +33,7 @@ They cover published music data such as charts, metadata databases and platform 
 
 **Why it matters:** A chart, a credit database and a platform each decide whether a remix, a sped-up sound or a featured artist is the same thing as the original. Those decisions are rarely published, and they change what the totals mean.
 
-**Evidence:** The TikTok Billboard Top 50 listed "Maps" by Yeah Yeah Yeahs as the original 2003 song for eight weeks at No. 1, although TikTok users were circulating a sped-up remix of one chorus line. The same chart listed "Like A Prayer (Choir Version)," a different recording, as its own entry. Liu and Taneja (2025) show how a single Billboard rank can merge very different audiences into one.
+**Evidence:** The TikTok Billboard Top 50 listed "Maps" by Yeah Yeah Yeahs as the original 2003 song for eight weeks at No. 1, although TikTok users were circulating a sped-up remix of one chorus line. The same chart listed "Like A Prayer (Choir Version)," a different recording, as its own entry. Liu and Taneja (2025) show how a single Billboard rank can merge very different audiences into one. From the 57 tracks in Rachel's MusicBrainz audit, 36 were categorized as release groups, 14 as recordings, and 7 as releases. These different categories of entities showed how different levels of representation of the same music could impact the information that researchers are able to collect and compare.
 
 **Recommended practice:** Define the unit of each dataset in its README, and record version, credit and source fields so that others can merge or split items differently.
 
@@ -45,7 +45,7 @@ They cover published music data such as charts, metadata databases and platform 
 
 **Why it matters:** Music platforms delete pages, archives miss weeks, and databases leave fields empty. What is absent often shows how a source works and whom it serves.
 
-**Evidence:** Four of Darren's 50 selected songs had no TikTok sound page, including "Alibi," a No. 1 song and TikTok's No. 3 global song of 2024. He kept them in a separate file with the reason. Only 75 of the chart's 77 weeks survive in the Wayback Machine, and both missing weeks were No. 1 weeks for "Maps," known now only through Billboard's articles.
+**Evidence:** Four of Darren's 50 selected songs had no TikTok sound page, including "Alibi," a No. 1 song and TikTok's No. 3 global song of 2024. He kept them in a separate file with the reason. Only 75 of the chart's 77 weeks survive in the Wayback Machine, and both missing weeks were No. 1 weeks for "Maps," known now only through Billboard's articles. Five of the 57 songs that Rachel audited needed additional study, and four of them had no artist credits recovered. This illustrated how, even in cases when the songs themselves are documented, the representation of collaborations may be affected by incomplete or missing recovered metadata.
 
 **Recommended practice:** Keep excluded or missing items in their own file with the reason, and report how much of a source survives.
 
@@ -78,6 +78,8 @@ They cover published music data such as charts, metadata databases and platform 
 ## Contributions
 
 Darren drafted the principle titles, claims, recommended practices and his own evidence. The dated history of the project, individual contributions and the division of labor are in [`Group A2/group-work-log.md`](Group%20A2/group-work-log.md).
+
+Rachel's MusicBrainz audit offers evidence to Principles 2 and 3 through analyzing differences in entity types, missing artist credits, and limitations of automated string matching. Her research shows how classification and computational techniques might affect the representation of musical collaboration.
 
 ### Min's contributed evidence (December 7, 2026)
 
